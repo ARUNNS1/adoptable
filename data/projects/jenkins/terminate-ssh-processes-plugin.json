@@ -1,0 +1,20 @@
+{
+  "name": "terminate-ssh-processes-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/sshProcess-check-plugin",
+  "evidence": "https://plugins.jenkins.io/terminate-ssh-processes-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 646,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.189,
+    "estimate_mid": 0.286
+  },
+  "contributors_total": 2,
+  "contributors_12m": 0,
+  "age_years": 14.6,
+  "idle_months": 88.3,
+  "releases_12m": 0
+}

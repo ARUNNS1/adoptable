@@ -1,0 +1,20 @@
+{
+  "name": "maven-metadata-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/maven-metadata-plugin",
+  "evidence": "https://plugins.jenkins.io/maven-metadata-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1596,
+  "maintainers_listed": 2,
+  "active_security_warnings": 2,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.249,
+    "estimate_mid": 0.346
+  },
+  "contributors_total": 16,
+  "contributors_12m": 0,
+  "age_years": 14.7,
+  "idle_months": 28.5,
+  "releases_12m": 0
+}

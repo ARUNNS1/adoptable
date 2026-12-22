@@ -1,0 +1,11 @@
+{
+  "name": "build-alias-setter",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/build-alias-setter-plugin",
+  "evidence": "https://plugins.jenkins.io/build-alias-setter/",
+  "status": "officially-seeking-maintainer",
+  "installs": 211,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

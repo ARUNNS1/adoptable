@@ -1,0 +1,11 @@
+{
+  "name": "ios-device-connector",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/ios-device-connector-plugin",
+  "evidence": "https://plugins.jenkins.io/ios-device-connector/",
+  "status": "officially-seeking-maintainer",
+  "installs": 43,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

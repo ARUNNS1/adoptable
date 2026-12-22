@@ -1,0 +1,11 @@
+{
+  "name": "artifact-diff-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/artifact-diff-plugin",
+  "evidence": "https://plugins.jenkins.io/artifact-diff-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 204,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

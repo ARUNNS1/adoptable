@@ -1,0 +1,11 @@
+{
+  "name": "clearcase-ucm-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/clearcase-ucm-plugin",
+  "evidence": "https://plugins.jenkins.io/clearcase-ucm-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 86,
+  "maintainers_listed": 3,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

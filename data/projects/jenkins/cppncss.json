@@ -1,0 +1,11 @@
+{
+  "name": "cppncss",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/cppncss-plugin",
+  "evidence": "https://plugins.jenkins.io/cppncss/",
+  "status": "officially-seeking-maintainer",
+  "installs": 270,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

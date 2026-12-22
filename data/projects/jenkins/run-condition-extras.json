@@ -1,0 +1,20 @@
+{
+  "name": "run-condition-extras",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/run-condition-extras-plugin",
+  "evidence": "https://plugins.jenkins.io/run-condition-extras/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1583,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.18,
+    "estimate_mid": 0.277
+  },
+  "contributors_total": 3,
+  "contributors_12m": 0,
+  "age_years": 13.1,
+  "idle_months": 105.8,
+  "releases_12m": 0
+}

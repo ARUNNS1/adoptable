@@ -1,0 +1,11 @@
+{
+  "name": "argus-notifier",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/argus-notifier-plugin",
+  "evidence": "https://plugins.jenkins.io/argus-notifier/",
+  "status": "officially-seeking-maintainer",
+  "installs": 11,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

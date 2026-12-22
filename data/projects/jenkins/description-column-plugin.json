@@ -1,0 +1,11 @@
+{
+  "name": "description-column-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/description-column-plugin",
+  "evidence": "https://plugins.jenkins.io/description-column-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 405,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

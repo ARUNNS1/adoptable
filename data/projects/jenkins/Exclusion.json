@@ -1,0 +1,20 @@
+{
+  "name": "Exclusion",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/exclusion-plugin",
+  "evidence": "https://plugins.jenkins.io/Exclusion/",
+  "status": "officially-seeking-maintainer",
+  "installs": 612,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.251,
+    "estimate_mid": 0.348
+  },
+  "contributors_total": 18,
+  "contributors_12m": 0,
+  "age_years": 15.6,
+  "idle_months": 28.5,
+  "releases_12m": 0
+}

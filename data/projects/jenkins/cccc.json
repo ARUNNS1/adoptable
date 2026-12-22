@@ -1,0 +1,11 @@
+{
+  "name": "cccc",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/cccc-plugin",
+  "evidence": "https://plugins.jenkins.io/cccc/",
+  "status": "officially-seeking-maintainer",
+  "installs": 157,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

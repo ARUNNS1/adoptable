@@ -1,0 +1,11 @@
+{
+  "name": "gating-core",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/gating-core-plugin",
+  "evidence": "https://plugins.jenkins.io/gating-core/",
+  "status": "officially-seeking-maintainer",
+  "installs": 19,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

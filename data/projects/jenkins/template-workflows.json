@@ -1,0 +1,11 @@
+{
+  "name": "template-workflows",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/template-workflows-plugin",
+  "evidence": "https://plugins.jenkins.io/template-workflows/",
+  "status": "officially-seeking-maintainer",
+  "installs": 313,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

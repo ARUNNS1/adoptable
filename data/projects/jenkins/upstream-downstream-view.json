@@ -1,0 +1,11 @@
+{
+  "name": "upstream-downstream-view",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/upstream-downstream-view-plugin",
+  "evidence": "https://plugins.jenkins.io/upstream-downstream-view/",
+  "status": "officially-seeking-maintainer",
+  "installs": 177,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

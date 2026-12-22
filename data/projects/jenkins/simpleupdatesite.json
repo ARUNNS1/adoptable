@@ -1,0 +1,11 @@
+{
+  "name": "simpleupdatesite",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/simpleupdatesite-plugin",
+  "evidence": "https://plugins.jenkins.io/simpleupdatesite/",
+  "status": "officially-seeking-maintainer",
+  "installs": 7,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

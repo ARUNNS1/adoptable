@@ -1,0 +1,11 @@
+{
+  "name": "jboss",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/jboss-plugin",
+  "evidence": "https://plugins.jenkins.io/jboss/",
+  "status": "officially-seeking-maintainer",
+  "installs": 182,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

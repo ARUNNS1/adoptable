@@ -1,0 +1,20 @@
+{
+  "name": "build-cause-run-condition",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/build-cause-run-condition-plugin",
+  "evidence": "https://plugins.jenkins.io/build-cause-run-condition/",
+  "status": "officially-seeking-maintainer",
+  "installs": 915,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.212,
+    "estimate_mid": 0.309
+  },
+  "contributors_total": 3,
+  "contributors_12m": 0,
+  "age_years": 14.4,
+  "idle_months": 47.6,
+  "releases_12m": 0
+}

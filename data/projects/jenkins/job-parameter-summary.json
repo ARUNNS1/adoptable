@@ -1,0 +1,20 @@
+{
+  "name": "job-parameter-summary",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/job-parameter-summary-plugin",
+  "evidence": "https://plugins.jenkins.io/job-parameter-summary/",
+  "status": "officially-seeking-maintainer",
+  "installs": 755,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.199,
+    "estimate_mid": 0.296
+  },
+  "contributors_total": 3,
+  "contributors_12m": 0,
+  "age_years": 13.7,
+  "idle_months": 82.3,
+  "releases_12m": 0
+}

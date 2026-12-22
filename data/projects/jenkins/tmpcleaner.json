@@ -1,0 +1,11 @@
+{
+  "name": "tmpcleaner",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/tmpcleaner-plugin",
+  "evidence": "https://plugins.jenkins.io/tmpcleaner/",
+  "status": "officially-seeking-maintainer",
+  "installs": 335,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

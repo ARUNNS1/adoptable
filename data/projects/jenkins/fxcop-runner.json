@@ -1,0 +1,11 @@
+{
+  "name": "fxcop-runner",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/fxcop-runner-plugin",
+  "evidence": "https://plugins.jenkins.io/fxcop-runner/",
+  "status": "officially-seeking-maintainer",
+  "installs": 288,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "sourcemonitor",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/sourcemonitor-plugin",
+  "evidence": "https://plugins.jenkins.io/sourcemonitor/",
+  "status": "officially-seeking-maintainer",
+  "installs": 66,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "testlink",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/testlink-plugin",
+  "evidence": "https://plugins.jenkins.io/testlink/",
+  "status": "officially-seeking-maintainer",
+  "installs": 355,
+  "maintainers_listed": 2,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

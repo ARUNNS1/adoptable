@@ -1,0 +1,20 @@
+{
+  "name": "promoted-builds-simple",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/promoted-builds-simple-plugin",
+  "evidence": "https://plugins.jenkins.io/promoted-builds-simple/",
+  "status": "officially-seeking-maintainer",
+  "installs": 646,
+  "maintainers_listed": 0,
+  "active_security_warnings": 2,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.131,
+    "estimate_mid": 0.228
+  },
+  "contributors_total": 4,
+  "contributors_12m": 0,
+  "age_years": 17.5,
+  "idle_months": 176.5,
+  "releases_12m": 0
+}

@@ -1,0 +1,20 @@
+{
+  "name": "environment-dashboard",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/environment-dashboard-plugin",
+  "evidence": "https://plugins.jenkins.io/environment-dashboard/",
+  "status": "officially-seeking-maintainer",
+  "installs": 506,
+  "maintainers_listed": 2,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.25,
+    "estimate_mid": 0.347
+  },
+  "contributors_total": 20,
+  "contributors_12m": 0,
+  "age_years": 12.1,
+  "idle_months": 41.8,
+  "releases_12m": 0
+}

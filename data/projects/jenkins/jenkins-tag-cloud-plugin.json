@@ -1,0 +1,11 @@
+{
+  "name": "jenkins-tag-cloud-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/tag-cloud-plugin",
+  "evidence": "https://plugins.jenkins.io/jenkins-tag-cloud-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 19,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

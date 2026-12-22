@@ -1,0 +1,20 @@
+{
+  "name": "custom-job-icon",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/custom-job-icon-plugin",
+  "evidence": "https://plugins.jenkins.io/custom-job-icon/",
+  "status": "officially-seeking-maintainer",
+  "installs": 508,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.126,
+    "estimate_mid": 0.223
+  },
+  "contributors_total": 3,
+  "contributors_12m": 0,
+  "age_years": 15.3,
+  "idle_months": 160.6,
+  "releases_12m": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "crittercism-dsym",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/crittercism-dsym-plugin",
+  "evidence": "https://plugins.jenkins.io/crittercism-dsym/",
+  "status": "officially-seeking-maintainer",
+  "installs": 28,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

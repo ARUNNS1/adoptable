@@ -1,0 +1,20 @@
+{
+  "name": "create-fingerprint",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/create-fingerprint-plugin",
+  "evidence": "https://plugins.jenkins.io/create-fingerprint/",
+  "status": "officially-seeking-maintainer",
+  "installs": 553,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.216,
+    "estimate_mid": 0.313
+  },
+  "contributors_total": 4,
+  "contributors_12m": 0,
+  "age_years": 15.1,
+  "idle_months": 48.0,
+  "releases_12m": 0
+}

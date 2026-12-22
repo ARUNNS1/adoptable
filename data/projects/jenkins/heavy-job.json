@@ -1,0 +1,20 @@
+{
+  "name": "heavy-job",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/heavy-job-plugin",
+  "evidence": "https://plugins.jenkins.io/heavy-job/",
+  "status": "officially-seeking-maintainer",
+  "installs": 724,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.126,
+    "estimate_mid": 0.223
+  },
+  "contributors_total": 3,
+  "contributors_12m": 0,
+  "age_years": 16.3,
+  "idle_months": 158.2,
+  "releases_12m": 0
+}

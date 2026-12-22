@@ -1,0 +1,11 @@
+{
+  "name": "mailmap-resolver",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/mailmap-resolver-plugin",
+  "evidence": "https://plugins.jenkins.io/mailmap-resolver/",
+  "status": "officially-seeking-maintainer",
+  "installs": 92,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "maven-dependency-update-trigger",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/maven-dependency-update-trigger-plugin",
+  "evidence": "https://plugins.jenkins.io/maven-dependency-update-trigger/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1571,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.209,
+    "estimate_mid": 0.306
+  },
+  "contributors_total": 6,
+  "contributors_12m": 0,
+  "age_years": 16.2,
+  "idle_months": 86.5,
+  "releases_12m": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "job-node-stalker",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/job-node-stalker-plugin",
+  "evidence": "https://plugins.jenkins.io/job-node-stalker/",
+  "status": "officially-seeking-maintainer",
+  "installs": 315,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "icon-shim",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/icon-shim-plugin",
+  "evidence": "https://plugins.jenkins.io/icon-shim/",
+  "status": "officially-seeking-maintainer",
+  "installs": 12067,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.227,
+    "estimate_mid": 0.324
+  },
+  "contributors_total": 10,
+  "contributors_12m": 0,
+  "age_years": 12.4,
+  "idle_months": 70.7,
+  "releases_12m": 0
+}

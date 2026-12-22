@@ -17,25 +17,25 @@ It starts with Jenkins, which had 346 plugins up for adoption on 22 December 202
 | [mercurial](https://github.com/jenkinsci/mercurial-plugin) | 36,329 | 7 | 1 | 1.6 | about 0.40 |
 | [job-dsl](https://github.com/jenkinsci/job-dsl-plugin) | 35,822 | 2 | 5 | 0.6 | 0.41 published |
 | [nodelabelparameter](https://github.com/jenkinsci/nodelabelparameter-plugin) | 15,966 | 2 | 2 | 0.3 | about 0.39 |
+| [commons-httpclient3-api](https://github.com/jenkinsci/commons-httpclient3-api-plugin) | 15,842 | 1 | 1 | 0.7 | about 0.30 |
 | [build-pipeline-plugin](https://github.com/jenkinsci/build-pipeline-plugin) | 14,572 | 5 | 4 | 0.0 | about 0.41 |
 | [build-timestamp](https://github.com/jenkinsci/build-timestamp-plugin) | 13,324 | 3 | 4 | 0.7 | about 0.37 |
 | [ivy](https://github.com/jenkinsci/ivy-plugin) | 12,484 | 1 | 2 | 1.3 | about 0.39 |
+| [icon-shim](https://github.com/jenkinsci/icon-shim-plugin) | 12,067 | 0 | 0 | 70.7 | about 0.32 |
 | [cvs](https://github.com/jenkinsci/cvs-plugin) | 12,044 | 2 | 3 | 2.7 | about 0.39 |
 | [description-setter](https://github.com/jenkinsci/description-setter-plugin) | 8,303 | 2 | 0 | 1.3 | about 0.36 |
 | [promoted-builds](https://github.com/jenkinsci/promoted-builds-plugin) | 7,950 | 9 | 4 | 1.3 | 0.34 published |
+| [jquery-ui](https://github.com/jenkinsci/jquery-ui-plugin) | 6,779 | 0 | 0 | 74.9 | about 0.32 |
 | [m2release](https://github.com/jenkinsci/m2release-plugin) | 6,772 | 2 | 3 | 3.9 | about 0.38 |
 | [nexus-artifact-uploader](https://github.com/jenkinsci/nexus-artifact-uploader-plugin) | 6,547 | 2 | 1 | 0.5 | about 0.36 |
 | [testng-plugin](https://github.com/jenkinsci/testng-plugin-plugin) | 6,185 | 3 | 3 | 1.3 | 0.41 published |
+| [permissive-script-security](https://github.com/jenkinsci/permissive-script-security-plugin) | 6,157 | 1 | 0 | 44.1 | about 0.31 |
 | [discard-old-build](https://github.com/jenkinsci/discard-old-build-plugin) | 5,687 | 1 | 1 | 0.7 | about 0.36 |
 | [flexible-publish](https://github.com/jenkinsci/flexible-publish-plugin) | 5,148 | 1 | 2 | 4.4 | about 0.35 |
 | [plot](https://github.com/jenkinsci/plot-plugin) | 4,607 | 4 | 2 | 1.3 | about 0.39 |
 | [preSCMbuildstep](https://github.com/jenkinsci/pre-scm-buildstep-plugin) | 4,564 | 1 | 0 | 1.3 | about 0.33 |
 | [versionnumber](https://github.com/jenkinsci/versionnumber-plugin) | 4,541 | 4 | 1 | 1.7 | about 0.36 |
 | [ssh2easy](https://github.com/jenkinsci/ssh2easy-plugin) | 4,463 | 1 | 0 | 28.5 | about 0.33 |
-| [JDK_Parameter_Plugin](https://github.com/jenkinsci/JDK_Parameter_Plugin-plugin) | 4,234 | 1 | 2 | 1.3 | about 0.35 |
-| [backup](https://github.com/jenkinsci/backup-plugin) | 3,694 | 2 | 1 | 8.8 | about 0.34 |
-| [pipeline-aggregator-view](https://github.com/jenkinsci/pipeline-aggregator-view-plugin) | 3,659 | 1 | 1 | 11.7 | about 0.36 |
-| [custom-tools-plugin](https://github.com/jenkinsci/custom-tools-plugin) | 3,444 | 4 | 0 | 40.9 | about 0.34 |
 <!-- table:end -->
 
 Installs come from the Jenkins plugin site. People and commit dates come from each project's git history. "Published" criticality is OpenSSF's own score from 25 July 2025. "About" means our estimate, explained [below](#how-criticality-is-estimated).

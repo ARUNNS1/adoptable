@@ -1,0 +1,11 @@
+{
+  "name": "slave-prerequisites",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/slave-prerequisites-plugin",
+  "evidence": "https://plugins.jenkins.io/slave-prerequisites/",
+  "status": "officially-seeking-maintainer",
+  "installs": 176,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

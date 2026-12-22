@@ -1,0 +1,11 @@
+{
+  "name": "accelerated-build-now-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/accelerated-build-now-plugin",
+  "evidence": "https://plugins.jenkins.io/accelerated-build-now-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 249,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

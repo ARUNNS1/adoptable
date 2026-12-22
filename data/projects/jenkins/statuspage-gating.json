@@ -1,0 +1,11 @@
+{
+  "name": "statuspage-gating",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/statuspage-gating-plugin",
+  "evidence": "https://plugins.jenkins.io/statuspage-gating/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

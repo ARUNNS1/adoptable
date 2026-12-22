@@ -1,0 +1,11 @@
+{
+  "name": "mongodb",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/mongodb-plugin",
+  "evidence": "https://plugins.jenkins.io/mongodb/",
+  "status": "officially-seeking-maintainer",
+  "installs": 127,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

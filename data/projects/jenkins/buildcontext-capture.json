@@ -1,0 +1,11 @@
+{
+  "name": "buildcontext-capture",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/buildcontext-capture-plugin",
+  "evidence": "https://plugins.jenkins.io/buildcontext-capture/",
+  "status": "officially-seeking-maintainer",
+  "installs": 123,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

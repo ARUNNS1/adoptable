@@ -1,0 +1,20 @@
+{
+  "name": "jobcopy-builder",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/jobcopy-builder-plugin",
+  "evidence": "https://plugins.jenkins.io/jobcopy-builder/",
+  "status": "officially-seeking-maintainer",
+  "installs": 915,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.225,
+    "estimate_mid": 0.322
+  },
+  "contributors_total": 6,
+  "contributors_12m": 0,
+  "age_years": 14.0,
+  "idle_months": 45.9,
+  "releases_12m": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "synergy",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/synergy_scm-plugin",
+  "evidence": "https://plugins.jenkins.io/synergy/",
+  "status": "officially-seeking-maintainer",
+  "installs": 38,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

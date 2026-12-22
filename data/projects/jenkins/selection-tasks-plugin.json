@@ -1,0 +1,11 @@
+{
+  "name": "selection-tasks-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/selection-tasks-plugin",
+  "evidence": "https://plugins.jenkins.io/selection-tasks-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 108,
+  "maintainers_listed": 0,
+  "active_security_warnings": 2,
+  "checked_on": "2026-12-22"
+}

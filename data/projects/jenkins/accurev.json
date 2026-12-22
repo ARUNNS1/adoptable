@@ -1,0 +1,11 @@
+{
+  "name": "accurev",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/accurev-plugin",
+  "evidence": "https://plugins.jenkins.io/accurev/",
+  "status": "officially-seeking-maintainer",
+  "installs": 110,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

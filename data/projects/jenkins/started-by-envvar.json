@@ -1,0 +1,11 @@
+{
+  "name": "started-by-envvar",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/started-by-envvar-plugin",
+  "evidence": "https://plugins.jenkins.io/started-by-envvar/",
+  "status": "officially-seeking-maintainer",
+  "installs": 299,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

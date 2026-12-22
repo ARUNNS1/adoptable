@@ -1,0 +1,11 @@
+{
+  "name": "lighthouse-report",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/lighthouse-report-plugin",
+  "evidence": "https://plugins.jenkins.io/lighthouse-report/",
+  "status": "officially-seeking-maintainer",
+  "installs": 281,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

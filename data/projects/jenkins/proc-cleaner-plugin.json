@@ -1,0 +1,11 @@
+{
+  "name": "proc-cleaner-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/proc-cleaner-plugin",
+  "evidence": "https://plugins.jenkins.io/proc-cleaner-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 108,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

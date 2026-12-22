@@ -1,0 +1,20 @@
+{
+  "name": "permissive-script-security",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/permissive-script-security-plugin",
+  "evidence": "https://plugins.jenkins.io/permissive-script-security/",
+  "status": "officially-seeking-maintainer",
+  "installs": 6157,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.217,
+    "estimate_mid": 0.314
+  },
+  "contributors_total": 4,
+  "contributors_12m": 0,
+  "age_years": 10.6,
+  "idle_months": 44.1,
+  "releases_12m": 0
+}

@@ -1,0 +1,20 @@
+{
+  "name": "uptime",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/uptime-plugin",
+  "evidence": "https://plugins.jenkins.io/uptime/",
+  "status": "officially-seeking-maintainer",
+  "installs": 506,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.202,
+    "estimate_mid": 0.299
+  },
+  "contributors_total": 4,
+  "contributors_12m": 0,
+  "age_years": 14.0,
+  "idle_months": 86.1,
+  "releases_12m": 0
+}

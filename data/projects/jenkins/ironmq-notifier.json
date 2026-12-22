@@ -1,0 +1,11 @@
+{
+  "name": "ironmq-notifier",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/ironmq-notifier-plugin",
+  "evidence": "https://plugins.jenkins.io/ironmq-notifier/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

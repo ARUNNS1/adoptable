@@ -1,0 +1,20 @@
+{
+  "name": "compress-artifacts",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/compress-artifacts-plugin",
+  "evidence": "https://plugins.jenkins.io/compress-artifacts/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1002,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.238,
+    "estimate_mid": 0.335
+  },
+  "contributors_total": 9,
+  "contributors_12m": 0,
+  "age_years": 13.3,
+  "idle_months": 21.7,
+  "releases_12m": 0
+}

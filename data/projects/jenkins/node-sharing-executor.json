@@ -1,0 +1,11 @@
+{
+  "name": "node-sharing-executor",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/node-sharing-plugin",
+  "evidence": "https://plugins.jenkins.io/node-sharing-executor/",
+  "status": "officially-seeking-maintainer",
+  "installs": 84,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "skype-notifier",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/skype-im-plugin",
+  "evidence": "https://plugins.jenkins.io/skype-notifier/",
+  "status": "officially-seeking-maintainer",
+  "installs": 93,
+  "maintainers_listed": 0,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "queue-cleanup",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/queue-cleanup-plugin",
+  "evidence": "https://plugins.jenkins.io/queue-cleanup/",
+  "status": "officially-seeking-maintainer",
+  "installs": 318,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

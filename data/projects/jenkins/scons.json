@@ -1,0 +1,11 @@
+{
+  "name": "scons",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/scons-plugin",
+  "evidence": "https://plugins.jenkins.io/scons/",
+  "status": "officially-seeking-maintainer",
+  "installs": 113,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

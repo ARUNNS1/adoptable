@@ -1,0 +1,11 @@
+{
+  "name": "aws-beanstalk-publisher-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/aws-beanstalk-publisher-plugin",
+  "evidence": "https://plugins.jenkins.io/aws-beanstalk-publisher-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 290,
+  "maintainers_listed": 1,
+  "active_security_warnings": 1,
+  "checked_on": "2026-12-22"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "unreliable-slave-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/unreliable-slave-plugin",
+  "evidence": "https://plugins.jenkins.io/unreliable-slave-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 21,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}

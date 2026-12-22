@@ -1,0 +1,11 @@
+{
+  "name": "mongodb-document-upload",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/mongodb-document-upload-plugin",
+  "evidence": "https://plugins.jenkins.io/mongodb-document-upload/",
+  "status": "officially-seeking-maintainer",
+  "installs": 67,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22"
+}
