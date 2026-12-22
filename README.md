@@ -4,7 +4,7 @@
 
 Hundreds of projects that companies run every day are asking for someone to look after them. Their communities publish lists, but the lists are scattered and few people read them. `adoptable` pulls them into one place and adds what a volunteer needs to know: how widely the project is used, how many people are still active on it, and how critical it is.
 
-It starts with Jenkins, which had 346 plugins up for adoption on 22 December 2026. This first release ships 53 widely used ones, and the weekly refresh adds the rest. Other communities come next.
+It starts with Jenkins, which had 346 plugins up for adoption on 22 December 2026. The list covers the ones whose code is publicly linked, and it refreshes every Monday. Other communities come next.
 
 ## Where help is needed most
 
@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: ARUNNS1/adoptable@v1
+      - uses: ARUNNS1/adoptable@main
         with:
           file: plugins.txt
 ```
