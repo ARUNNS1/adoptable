@@ -68,6 +68,7 @@ python adoptable.py check plugins.txt
 ```
 
 ## Before you adopt a project
+[हिंदी में पढ़ें](docs/before-you-adopt.hi.md)
 
 Adoption is a promise to the people who run that software.
 
