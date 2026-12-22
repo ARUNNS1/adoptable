@@ -79,7 +79,7 @@ Adoption is a promise to the people who run that software.
 
 ## Add a project
 
-One project is one small file, and you don't need to write code. See [CONTRIBUTING.md](CONTRIBUTING.md). If you'd rather code, [docs/first-issues.md](docs/first-issues.md) lists communities whose adoption lists nobody has connected yet.
+One project is one small file, and you don't need to write code. See [CONTRIBUTING.md](CONTRIBUTING.md). For other ways to help, pick a [`good first issue`](https://github.com/ARUNNS1/adoptable/labels/good%20first%20issue) or see [where to start](docs/first-issues.md).
 
 ## How criticality is estimated
 

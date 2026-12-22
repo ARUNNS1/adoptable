@@ -26,7 +26,7 @@ The file name must match `name` and the folder must match `ecosystem`. Leave the
 
 ## Other good contributions
 
-- **Confirm an entry.** Open the evidence link. If the project has found a maintainer, change `status` to `no-longer-listed`.
+- **Correct an entry.** If a project has found a maintainer, change `status` to `no-longer-listed` and link the proof in your pull request. Jenkins entries refresh themselves every Monday.
 - **Adopt something and tell us.** Update its entry and add a note.
 - **Connect another community.** See [docs/first-issues.md](docs/first-issues.md).
 
