@@ -1,0 +1,20 @@
+{
+  "name": "cvs",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/cvs-plugin",
+  "evidence": "https://plugins.jenkins.io/cvs/",
+  "status": "officially-seeking-maintainer",
+  "installs": 12044,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.291,
+    "estimate_mid": 0.388
+  },
+  "contributors_total": 52,
+  "contributors_12m": 3,
+  "age_years": 17.3,
+  "idle_months": 2.7,
+  "releases_12m": 1
+}

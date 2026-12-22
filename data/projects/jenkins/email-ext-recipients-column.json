@@ -1,0 +1,20 @@
+{
+  "name": "email-ext-recipients-column",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/email-ext-recipients-column-plugin",
+  "evidence": "https://plugins.jenkins.io/email-ext-recipients-column/",
+  "status": "officially-seeking-maintainer",
+  "installs": 2555,
+  "maintainers_listed": 1,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.239,
+    "estimate_mid": 0.336
+  },
+  "contributors_total": 7,
+  "contributors_12m": 0,
+  "age_years": 13.7,
+  "idle_months": 1.3,
+  "releases_12m": 0
+}

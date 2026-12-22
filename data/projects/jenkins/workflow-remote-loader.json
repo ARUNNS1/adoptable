@@ -1,0 +1,20 @@
+{
+  "name": "workflow-remote-loader",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/workflow-remote-loader-plugin",
+  "evidence": "https://plugins.jenkins.io/workflow-remote-loader/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1847,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.238,
+    "estimate_mid": 0.335
+  },
+  "contributors_total": 10,
+  "contributors_12m": 0,
+  "age_years": 11.3,
+  "idle_months": 32.4,
+  "releases_12m": 0
+}

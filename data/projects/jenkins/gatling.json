@@ -1,0 +1,20 @@
+{
+  "name": "gatling",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/gatling-plugin",
+  "evidence": "https://plugins.jenkins.io/gatling/",
+  "status": "officially-seeking-maintainer",
+  "installs": 2433,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.256,
+    "estimate_mid": 0.353
+  },
+  "contributors_total": 21,
+  "contributors_12m": 0,
+  "age_years": 14.3,
+  "idle_months": 18.2,
+  "releases_12m": 0
+}

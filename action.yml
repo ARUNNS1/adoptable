@@ -1,0 +1,23 @@
+name: adoptable
+description: Find out which of your Jenkins plugins are looking for a maintainer
+branding:
+  icon: heart
+  color: green
+inputs:
+  file:
+    description: Path to your Jenkins plugins.txt
+    default: plugins.txt
+  strict:
+    description: Set to "true" to fail the job when a plugin needs a maintainer
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        PLUGINS_FILE: ${{ inputs.file }}
+        STRICT: ${{ inputs.strict }}
+      run: |
+        options=(--github)
+        if [ "$STRICT" = "true" ]; then options+=(--strict); fi
+        python3 "$GITHUB_ACTION_PATH/adoptable.py" check "${options[@]}" -- "$PLUGINS_FILE"

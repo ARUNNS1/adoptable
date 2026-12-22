@@ -1,0 +1,20 @@
+{
+  "name": "project-stats-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/project-stats-plugin",
+  "evidence": "https://plugins.jenkins.io/project-stats-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1314,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.234,
+    "estimate_mid": 0.331
+  },
+  "contributors_total": 7,
+  "contributors_12m": 0,
+  "age_years": 15.7,
+  "idle_months": 15.8,
+  "releases_12m": 0
+}

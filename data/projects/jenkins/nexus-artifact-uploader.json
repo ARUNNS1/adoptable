@@ -1,0 +1,20 @@
+{
+  "name": "nexus-artifact-uploader",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/nexus-artifact-uploader-plugin",
+  "evidence": "https://plugins.jenkins.io/nexus-artifact-uploader/",
+  "status": "officially-seeking-maintainer",
+  "installs": 6547,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.268,
+    "estimate_mid": 0.365
+  },
+  "contributors_total": 14,
+  "contributors_12m": 1,
+  "age_years": 10.8,
+  "idle_months": 0.5,
+  "releases_12m": 1
+}

@@ -1,0 +1,1075 @@
+{
+ "count": 53,
+ "projects": [
+  {
+   "name": "run-condition",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/run-condition-plugin",
+   "evidence": "https://plugins.jenkins.io/run-condition/",
+   "status": "officially-seeking-maintainer",
+   "installs": 51431,
+   "maintainers_listed": 5,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.268,
+    "estimate_mid": 0.365
+   },
+   "contributors_total": 24,
+   "contributors_12m": 4,
+   "age_years": 15.1,
+   "idle_months": 0.7,
+   "releases_12m": 0
+  },
+  {
+   "name": "conditional-buildstep",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/conditional-buildstep-plugin",
+   "evidence": "https://plugins.jenkins.io/conditional-buildstep/",
+   "status": "officially-seeking-maintainer",
+   "installs": 46908,
+   "maintainers_listed": 7,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.272,
+    "estimate_mid": 0.369
+   },
+   "contributors_total": 31,
+   "contributors_12m": 2,
+   "age_years": 15.2,
+   "idle_months": 0.7,
+   "releases_12m": 0
+  },
+  {
+   "name": "copyartifact",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/copyartifact-plugin",
+   "evidence": "https://plugins.jenkins.io/copyartifact/",
+   "status": "officially-seeking-maintainer",
+   "installs": 39784,
+   "maintainers_listed": 4,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.302,
+    "estimate_mid": 0.399,
+    "published": 0.348,
+    "published_on": "2025-07-25"
+   },
+   "contributors_total": 61,
+   "contributors_12m": 2,
+   "age_years": 16.8,
+   "idle_months": 0.3,
+   "releases_12m": 2
+  },
+  {
+   "name": "mercurial",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/mercurial-plugin",
+   "evidence": "https://plugins.jenkins.io/mercurial/",
+   "status": "officially-seeking-maintainer",
+   "installs": 36329,
+   "maintainers_listed": 7,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.3,
+    "estimate_mid": 0.397
+   },
+   "contributors_total": 76,
+   "contributors_12m": 1,
+   "age_years": 19.7,
+   "idle_months": 1.6,
+   "releases_12m": 1
+  },
+  {
+   "name": "job-dsl",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/job-dsl-plugin",
+   "evidence": "https://plugins.jenkins.io/job-dsl/",
+   "status": "officially-seeking-maintainer",
+   "installs": 35822,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.358,
+    "estimate_mid": 0.455,
+    "published": 0.412,
+    "published_on": "2025-07-25"
+   },
+   "contributors_total": 256,
+   "contributors_12m": 5,
+   "age_years": 15.0,
+   "idle_months": 0.6,
+   "releases_12m": 5
+  },
+  {
+   "name": "nodelabelparameter",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/nodelabelparameter-plugin",
+   "evidence": "https://plugins.jenkins.io/nodelabelparameter/",
+   "status": "officially-seeking-maintainer",
+   "installs": 15966,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.289,
+    "estimate_mid": 0.386
+   },
+   "contributors_total": 38,
+   "contributors_12m": 2,
+   "age_years": 15.6,
+   "idle_months": 0.3,
+   "releases_12m": 1
+  },
+  {
+   "name": "build-pipeline-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/build-pipeline-plugin",
+   "evidence": "https://plugins.jenkins.io/build-pipeline-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 14572,
+   "maintainers_listed": 5,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.316,
+    "estimate_mid": 0.413
+   },
+   "contributors_total": 83,
+   "contributors_12m": 4,
+   "age_years": 15.8,
+   "idle_months": 0.0,
+   "releases_12m": 2
+  },
+  {
+   "name": "build-timestamp",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/build-timestamp-plugin",
+   "evidence": "https://plugins.jenkins.io/build-timestamp/",
+   "status": "officially-seeking-maintainer",
+   "installs": 13324,
+   "maintainers_listed": 3,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.272,
+    "estimate_mid": 0.369
+   },
+   "contributors_total": 18,
+   "contributors_12m": 4,
+   "age_years": 11.0,
+   "idle_months": 0.7,
+   "releases_12m": 1
+  },
+  {
+   "name": "ivy",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/ivy-plugin",
+   "evidence": "https://plugins.jenkins.io/ivy/",
+   "status": "officially-seeking-maintainer",
+   "installs": 12484,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.292,
+    "estimate_mid": 0.389
+   },
+   "contributors_total": 41,
+   "contributors_12m": 2,
+   "age_years": 19.1,
+   "idle_months": 1.3,
+   "releases_12m": 2
+  },
+  {
+   "name": "cvs",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/cvs-plugin",
+   "evidence": "https://plugins.jenkins.io/cvs/",
+   "status": "officially-seeking-maintainer",
+   "installs": 12044,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.291,
+    "estimate_mid": 0.388
+   },
+   "contributors_total": 52,
+   "contributors_12m": 3,
+   "age_years": 17.3,
+   "idle_months": 2.7,
+   "releases_12m": 1
+  },
+  {
+   "name": "description-setter",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/description-setter-plugin",
+   "evidence": "https://plugins.jenkins.io/description-setter/",
+   "status": "officially-seeking-maintainer",
+   "installs": 8303,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.267,
+    "estimate_mid": 0.364
+   },
+   "contributors_total": 27,
+   "contributors_12m": 0,
+   "age_years": 18.9,
+   "idle_months": 1.3,
+   "releases_12m": 0
+  },
+  {
+   "name": "promoted-builds",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/promoted-builds-plugin",
+   "evidence": "https://plugins.jenkins.io/promoted-builds/",
+   "status": "officially-seeking-maintainer",
+   "installs": 7950,
+   "maintainers_listed": 9,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.307,
+    "estimate_mid": 0.404,
+    "published": 0.342,
+    "published_on": "2025-07-25"
+   },
+   "contributors_total": 103,
+   "contributors_12m": 4,
+   "age_years": 20.1,
+   "idle_months": 1.3,
+   "releases_12m": 1
+  },
+  {
+   "name": "m2release",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/m2release-plugin",
+   "evidence": "https://plugins.jenkins.io/m2release/",
+   "status": "officially-seeking-maintainer",
+   "installs": 6772,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.282,
+    "estimate_mid": 0.379
+   },
+   "contributors_total": 33,
+   "contributors_12m": 3,
+   "age_years": 17.8,
+   "idle_months": 3.9,
+   "releases_12m": 1
+  },
+  {
+   "name": "nexus-artifact-uploader",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/nexus-artifact-uploader-plugin",
+   "evidence": "https://plugins.jenkins.io/nexus-artifact-uploader/",
+   "status": "officially-seeking-maintainer",
+   "installs": 6547,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.268,
+    "estimate_mid": 0.365
+   },
+   "contributors_total": 14,
+   "contributors_12m": 1,
+   "age_years": 10.8,
+   "idle_months": 0.5,
+   "releases_12m": 1
+  },
+  {
+   "name": "testng-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/testng-plugin-plugin",
+   "evidence": "https://plugins.jenkins.io/testng-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 6185,
+   "maintainers_listed": 3,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.296,
+    "estimate_mid": 0.393,
+    "published": 0.411,
+    "published_on": "2025-07-25"
+   },
+   "contributors_total": 39,
+   "contributors_12m": 3,
+   "age_years": 16.4,
+   "idle_months": 1.3,
+   "releases_12m": 3
+  },
+  {
+   "name": "discard-old-build",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/discard-old-build-plugin",
+   "evidence": "https://plugins.jenkins.io/discard-old-build/",
+   "status": "officially-seeking-maintainer",
+   "installs": 5687,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.26,
+    "estimate_mid": 0.357
+   },
+   "contributors_total": 18,
+   "contributors_12m": 1,
+   "age_years": 13.9,
+   "idle_months": 0.7,
+   "releases_12m": 0
+  },
+  {
+   "name": "flexible-publish",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/flexible-publish-plugin",
+   "evidence": "https://plugins.jenkins.io/flexible-publish/",
+   "status": "officially-seeking-maintainer",
+   "installs": 5148,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.256,
+    "estimate_mid": 0.353
+   },
+   "contributors_total": 10,
+   "contributors_12m": 2,
+   "age_years": 15.1,
+   "idle_months": 4.4,
+   "releases_12m": 1
+  },
+  {
+   "name": "plot",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/plot-plugin",
+   "evidence": "https://plugins.jenkins.io/plot/",
+   "status": "officially-seeking-maintainer",
+   "installs": 4607,
+   "maintainers_listed": 4,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.295,
+    "estimate_mid": 0.392
+   },
+   "contributors_total": 56,
+   "contributors_12m": 2,
+   "age_years": 19.6,
+   "idle_months": 1.3,
+   "releases_12m": 1
+  },
+  {
+   "name": "preSCMbuildstep",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/pre-scm-buildstep-plugin",
+   "evidence": "https://plugins.jenkins.io/preSCMbuildstep/",
+   "status": "officially-seeking-maintainer",
+   "installs": 4564,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.232,
+    "estimate_mid": 0.329
+   },
+   "contributors_total": 5,
+   "contributors_12m": 0,
+   "age_years": 15.4,
+   "idle_months": 1.3,
+   "releases_12m": 0
+  },
+  {
+   "name": "versionnumber",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/versionnumber-plugin",
+   "evidence": "https://plugins.jenkins.io/versionnumber/",
+   "status": "officially-seeking-maintainer",
+   "installs": 4541,
+   "maintainers_listed": 4,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.265,
+    "estimate_mid": 0.362
+   },
+   "contributors_total": 25,
+   "contributors_12m": 1,
+   "age_years": 17.3,
+   "idle_months": 1.7,
+   "releases_12m": 0
+  },
+  {
+   "name": "ssh2easy",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/ssh2easy-plugin",
+   "evidence": "https://plugins.jenkins.io/ssh2easy/",
+   "status": "officially-seeking-maintainer",
+   "installs": 4463,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.229,
+    "estimate_mid": 0.326
+   },
+   "contributors_total": 6,
+   "contributors_12m": 0,
+   "age_years": 11.6,
+   "idle_months": 28.5,
+   "releases_12m": 0
+  },
+  {
+   "name": "JDK_Parameter_Plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/JDK_Parameter_Plugin-plugin",
+   "evidence": "https://plugins.jenkins.io/JDK_Parameter_Plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 4234,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.255,
+    "estimate_mid": 0.352
+   },
+   "contributors_total": 9,
+   "contributors_12m": 2,
+   "age_years": 13.5,
+   "idle_months": 1.3,
+   "releases_12m": 1
+  },
+  {
+   "name": "backup",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/backup-plugin",
+   "evidence": "https://plugins.jenkins.io/backup/",
+   "status": "officially-seeking-maintainer",
+   "installs": 3694,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.243,
+    "estimate_mid": 0.34
+   },
+   "contributors_total": 10,
+   "contributors_12m": 1,
+   "age_years": 18.0,
+   "idle_months": 8.8,
+   "releases_12m": 0
+  },
+  {
+   "name": "pipeline-aggregator-view",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/pipeline-aggregator-view-plugin",
+   "evidence": "https://plugins.jenkins.io/pipeline-aggregator-view/",
+   "status": "officially-seeking-maintainer",
+   "installs": 3659,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.266,
+    "estimate_mid": 0.363
+   },
+   "contributors_total": 14,
+   "contributors_12m": 1,
+   "age_years": 10.2,
+   "idle_months": 11.7,
+   "releases_12m": 2
+  },
+  {
+   "name": "custom-tools-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/custom-tools-plugin",
+   "evidence": "https://plugins.jenkins.io/custom-tools-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 3444,
+   "maintainers_listed": 4,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.246,
+    "estimate_mid": 0.343
+   },
+   "contributors_total": 16,
+   "contributors_12m": 0,
+   "age_years": 15.0,
+   "idle_months": 40.9,
+   "releases_12m": 0
+  },
+  {
+   "name": "hudson-wsclean-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/wsclean-plugin",
+   "evidence": "https://plugins.jenkins.io/hudson-wsclean-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 2868,
+   "maintainers_listed": 3,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.233,
+    "estimate_mid": 0.33
+   },
+   "contributors_total": 10,
+   "contributors_12m": 0,
+   "age_years": 17.8,
+   "idle_months": 53.3,
+   "releases_12m": 0
+  },
+  {
+   "name": "email-ext-recipients-column",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/email-ext-recipients-column-plugin",
+   "evidence": "https://plugins.jenkins.io/email-ext-recipients-column/",
+   "status": "officially-seeking-maintainer",
+   "installs": 2555,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.239,
+    "estimate_mid": 0.336
+   },
+   "contributors_total": 7,
+   "contributors_12m": 0,
+   "age_years": 13.7,
+   "idle_months": 1.3,
+   "releases_12m": 0
+  },
+  {
+   "name": "gatling",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/gatling-plugin",
+   "evidence": "https://plugins.jenkins.io/gatling/",
+   "status": "officially-seeking-maintainer",
+   "installs": 2433,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.256,
+    "estimate_mid": 0.353
+   },
+   "contributors_total": 21,
+   "contributors_12m": 0,
+   "age_years": 14.3,
+   "idle_months": 18.2,
+   "releases_12m": 0
+  },
+  {
+   "name": "last-changes",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/last-changes-plugin",
+   "evidence": "https://plugins.jenkins.io/last-changes/",
+   "status": "officially-seeking-maintainer",
+   "installs": 2320,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.27,
+    "estimate_mid": 0.367
+   },
+   "contributors_total": 19,
+   "contributors_12m": 1,
+   "age_years": 10.5,
+   "idle_months": 1.3,
+   "releases_12m": 1
+  },
+  {
+   "name": "matrix-combinations-parameter",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/matrix-combinations-plugin",
+   "evidence": "https://plugins.jenkins.io/matrix-combinations-parameter/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1998,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.242,
+    "estimate_mid": 0.339
+   },
+   "contributors_total": 11,
+   "contributors_12m": 0,
+   "age_years": 13.4,
+   "idle_months": 21.8,
+   "releases_12m": 0
+  },
+  {
+   "name": "release",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/release-plugin",
+   "evidence": "https://plugins.jenkins.io/release/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1973,
+   "maintainers_listed": 4,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.266,
+    "estimate_mid": 0.363
+   },
+   "contributors_total": 33,
+   "contributors_12m": 0,
+   "age_years": 17.9,
+   "idle_months": 17.9,
+   "releases_12m": 0
+  },
+  {
+   "name": "slave-setup",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/agent-setup-plugin",
+   "evidence": "https://plugins.jenkins.io/slave-setup/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1947,
+   "maintainers_listed": 3,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.261,
+    "estimate_mid": 0.358
+   },
+   "contributors_total": 13,
+   "contributors_12m": 1,
+   "age_years": 15.3,
+   "idle_months": 1.3,
+   "releases_12m": 1
+  },
+  {
+   "name": "cucumber-testresult-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/cucumber-testresult-plugin",
+   "evidence": "https://plugins.jenkins.io/cucumber-testresult-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1914,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.215,
+    "estimate_mid": 0.312
+   },
+   "contributors_total": 8,
+   "contributors_12m": 0,
+   "age_years": 13.3,
+   "idle_months": 86.5,
+   "releases_12m": 0
+  },
+  {
+   "name": "downstream-buildview",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/downstream-buildview-plugin",
+   "evidence": "https://plugins.jenkins.io/downstream-buildview/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1863,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.238,
+    "estimate_mid": 0.335
+   },
+   "contributors_total": 12,
+   "contributors_12m": 0,
+   "age_years": 17.0,
+   "idle_months": 48.0,
+   "releases_12m": 0
+  },
+  {
+   "name": "port-allocator",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/port-allocator-plugin",
+   "evidence": "https://plugins.jenkins.io/port-allocator/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1849,
+   "maintainers_listed": 2,
+   "active_security_warnings": 1,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.257,
+    "estimate_mid": 0.354
+   },
+   "contributors_total": 17,
+   "contributors_12m": 1,
+   "age_years": 19.2,
+   "idle_months": 1.3,
+   "releases_12m": 0
+  },
+  {
+   "name": "workflow-remote-loader",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/workflow-remote-loader-plugin",
+   "evidence": "https://plugins.jenkins.io/workflow-remote-loader/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1847,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.238,
+    "estimate_mid": 0.335
+   },
+   "contributors_total": 10,
+   "contributors_12m": 0,
+   "age_years": 11.3,
+   "idle_months": 32.4,
+   "releases_12m": 0
+  },
+  {
+   "name": "slave-status",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/slave-status-plugin",
+   "evidence": "https://plugins.jenkins.io/slave-status/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1644,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.224,
+    "estimate_mid": 0.321
+   },
+   "contributors_total": 6,
+   "contributors_12m": 0,
+   "age_years": 17.7,
+   "idle_months": 48.0,
+   "releases_12m": 0
+  },
+  {
+   "name": "discord-notifier",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/discord-notifier-plugin",
+   "evidence": "https://plugins.jenkins.io/discord-notifier/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1618,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.291,
+    "estimate_mid": 0.388
+   },
+   "contributors_total": 30,
+   "contributors_12m": 4,
+   "age_years": 9.7,
+   "idle_months": 1.3,
+   "releases_12m": 3
+  },
+  {
+   "name": "templating-engine",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/templating-engine-plugin",
+   "evidence": "https://plugins.jenkins.io/templating-engine/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1494,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.257,
+    "estimate_mid": 0.354
+   },
+   "contributors_total": 27,
+   "contributors_12m": 0,
+   "age_years": 8.0,
+   "idle_months": 20.4,
+   "releases_12m": 0
+  },
+  {
+   "name": "envfile",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/envfile-plugin",
+   "evidence": "https://plugins.jenkins.io/envfile/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1487,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.23,
+    "estimate_mid": 0.327
+   },
+   "contributors_total": 8,
+   "contributors_12m": 0,
+   "age_years": 16.9,
+   "idle_months": 48.0,
+   "releases_12m": 0
+  },
+  {
+   "name": "pollscm",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/pollscm-plugin",
+   "evidence": "https://plugins.jenkins.io/pollscm/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1422,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.246,
+    "estimate_mid": 0.343
+   },
+   "contributors_total": 9,
+   "contributors_12m": 1,
+   "age_years": 15.0,
+   "idle_months": 0.7,
+   "releases_12m": 0
+  },
+  {
+   "name": "android-emulator",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/android-emulator-plugin",
+   "evidence": "https://plugins.jenkins.io/android-emulator/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1413,
+   "maintainers_listed": 4,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.286,
+    "estimate_mid": 0.383,
+    "published": 0.426,
+    "published_on": "2025-07-25"
+   },
+   "contributors_total": 39,
+   "contributors_12m": 2,
+   "age_years": 16.7,
+   "idle_months": 1.6,
+   "releases_12m": 1
+  },
+  {
+   "name": "any-buildstep",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/any-buildstep-plugin",
+   "evidence": "https://plugins.jenkins.io/any-buildstep/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1388,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.221,
+    "estimate_mid": 0.318
+   },
+   "contributors_total": 5,
+   "contributors_12m": 0,
+   "age_years": 15.1,
+   "idle_months": 47.8,
+   "releases_12m": 0
+  },
+  {
+   "name": "text-finder-run-condition",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/text-finder-run-condition-plugin",
+   "evidence": "https://plugins.jenkins.io/text-finder-run-condition/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1369,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.205,
+    "estimate_mid": 0.302
+   },
+   "contributors_total": 2,
+   "contributors_12m": 0,
+   "age_years": 14.4,
+   "idle_months": 48.0,
+   "releases_12m": 0
+  },
+  {
+   "name": "sloccount",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/sloccount-plugin",
+   "evidence": "https://plugins.jenkins.io/sloccount/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1319,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.26,
+    "estimate_mid": 0.357
+   },
+   "contributors_total": 28,
+   "contributors_12m": 0,
+   "age_years": 17.8,
+   "idle_months": 28.5,
+   "releases_12m": 0
+  },
+  {
+   "name": "project-stats-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/project-stats-plugin",
+   "evidence": "https://plugins.jenkins.io/project-stats-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1314,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.234,
+    "estimate_mid": 0.331
+   },
+   "contributors_total": 7,
+   "contributors_12m": 0,
+   "age_years": 15.7,
+   "idle_months": 15.8,
+   "releases_12m": 0
+  },
+  {
+   "name": "progress-bar-column-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/progress-bar-column-plugin",
+   "evidence": "https://plugins.jenkins.io/progress-bar-column-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1270,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.221,
+    "estimate_mid": 0.318
+   },
+   "contributors_total": 5,
+   "contributors_12m": 0,
+   "age_years": 15.4,
+   "idle_months": 47.7,
+   "releases_12m": 0
+  },
+  {
+   "name": "nant",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/nant-plugin",
+   "evidence": "https://plugins.jenkins.io/nant/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1263,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.249,
+    "estimate_mid": 0.346
+   },
+   "contributors_total": 16,
+   "contributors_12m": 0,
+   "age_years": 19.3,
+   "idle_months": 24.1,
+   "releases_12m": 0
+  },
+  {
+   "name": "build-keeper-plugin",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/build-keeper-plugin",
+   "evidence": "https://plugins.jenkins.io/build-keeper-plugin/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1155,
+   "maintainers_listed": 0,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.212,
+    "estimate_mid": 0.309
+   },
+   "contributors_total": 3,
+   "contributors_12m": 0,
+   "age_years": 15.4,
+   "idle_months": 47.8,
+   "releases_12m": 0
+  },
+  {
+   "name": "doxygen",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/doxygen-plugin",
+   "evidence": "https://plugins.jenkins.io/doxygen/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1150,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.247,
+    "estimate_mid": 0.344
+   },
+   "contributors_total": 19,
+   "contributors_12m": 0,
+   "age_years": 18.1,
+   "idle_months": 48.0,
+   "releases_12m": 0
+  },
+  {
+   "name": "jira-ext",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/jira-ext-plugin",
+   "evidence": "https://plugins.jenkins.io/jira-ext/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1049,
+   "maintainers_listed": 1,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.247,
+    "estimate_mid": 0.344
+   },
+   "contributors_total": 15,
+   "contributors_12m": 0,
+   "age_years": 11.2,
+   "idle_months": 28.5,
+   "releases_12m": 0
+  },
+  {
+   "name": "xvnc",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/xvnc-plugin",
+   "evidence": "https://plugins.jenkins.io/xvnc/",
+   "status": "officially-seeking-maintainer",
+   "installs": 1033,
+   "maintainers_listed": 3,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.238,
+    "estimate_mid": 0.335
+   },
+   "contributors_total": 15,
+   "contributors_12m": 0,
+   "age_years": 20.1,
+   "idle_months": 62.3,
+   "releases_12m": 0
+  },
+  {
+   "name": "elastic-axis",
+   "ecosystem": "jenkins",
+   "repo": "https://github.com/jenkinsci/elastic-axis-plugin",
+   "evidence": "https://plugins.jenkins.io/elastic-axis/",
+   "status": "officially-seeking-maintainer",
+   "installs": 667,
+   "maintainers_listed": 2,
+   "active_security_warnings": 0,
+   "checked_on": "2026-12-22",
+   "criticality": {
+    "estimate_low": 0.253,
+    "estimate_mid": 0.35
+   },
+   "contributors_total": 12,
+   "contributors_12m": 0,
+   "age_years": 13.7,
+   "idle_months": 0.7,
+   "releases_12m": 0
+  }
+ ]
+}

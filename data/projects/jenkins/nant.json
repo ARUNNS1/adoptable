@@ -1,0 +1,20 @@
+{
+  "name": "nant",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/nant-plugin",
+  "evidence": "https://plugins.jenkins.io/nant/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1263,
+  "maintainers_listed": 0,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.249,
+    "estimate_mid": 0.346
+  },
+  "contributors_total": 16,
+  "contributors_12m": 0,
+  "age_years": 19.3,
+  "idle_months": 24.1,
+  "releases_12m": 0
+}

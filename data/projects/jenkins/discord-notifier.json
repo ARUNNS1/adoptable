@@ -1,0 +1,20 @@
+{
+  "name": "discord-notifier",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/discord-notifier-plugin",
+  "evidence": "https://plugins.jenkins.io/discord-notifier/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1618,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.291,
+    "estimate_mid": 0.388
+  },
+  "contributors_total": 30,
+  "contributors_12m": 4,
+  "age_years": 9.7,
+  "idle_months": 1.3,
+  "releases_12m": 3
+}

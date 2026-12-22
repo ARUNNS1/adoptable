@@ -1,0 +1,51 @@
+# Contributing
+
+Every kind of help counts. Adding one project takes about five minutes.
+
+## Add a project
+
+1. Find a project whose community **officially** says it needs a maintainer. A quiet repository is not enough. You need a public page, label or notice.
+2. Create one file: `data/projects/<community>/<project>.json`.
+3. Fill it in:
+
+```json
+{
+  "name": "example-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/example-plugin",
+  "evidence": "https://plugins.jenkins.io/example-plugin/",
+  "status": "officially-seeking-maintainer",
+  "checked_on": "2026-12-22",
+  "notes": "Optional: one line about what kind of help is needed."
+}
+```
+
+4. Open a pull request. An automatic check tells you if anything is wrong, in plain words.
+
+The file name must match `name` and the folder must match `ecosystem`. Leave the numbers out: the weekly job fills them in.
+
+## Other good contributions
+
+- **Confirm an entry.** Open the evidence link. If the project has found a maintainer, change `status` to `no-longer-listed`.
+- **Adopt something and tell us.** Update its entry and add a note.
+- **Connect another community.** See [docs/first-issues.md](docs/first-issues.md).
+
+## Using AI
+
+AI tools are fine. Two rules:
+
+- Say in the pull request that you used one.
+- Open the evidence link yourself and check it says what the entry says. A person has to stand behind every entry.
+
+Pull requests opened by unattended agents will be closed.
+
+## Running the checks
+
+```
+python adoptable.py validate
+python -m unittest discover -s tests
+```
+
+## Be kind
+
+Maintainers of these projects gave their time for free, often for years. Never describe a project or the people behind it as "dead", "abandoned" or "failed".

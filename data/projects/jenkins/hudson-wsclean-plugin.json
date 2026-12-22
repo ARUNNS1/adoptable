@@ -1,0 +1,20 @@
+{
+  "name": "hudson-wsclean-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/wsclean-plugin",
+  "evidence": "https://plugins.jenkins.io/hudson-wsclean-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 2868,
+  "maintainers_listed": 3,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.233,
+    "estimate_mid": 0.33
+  },
+  "contributors_total": 10,
+  "contributors_12m": 0,
+  "age_years": 17.8,
+  "idle_months": 53.3,
+  "releases_12m": 0
+}

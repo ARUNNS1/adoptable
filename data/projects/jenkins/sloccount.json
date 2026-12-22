@@ -1,0 +1,20 @@
+{
+  "name": "sloccount",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/sloccount-plugin",
+  "evidence": "https://plugins.jenkins.io/sloccount/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1319,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.26,
+    "estimate_mid": 0.357
+  },
+  "contributors_total": 28,
+  "contributors_12m": 0,
+  "age_years": 17.8,
+  "idle_months": 28.5,
+  "releases_12m": 0
+}

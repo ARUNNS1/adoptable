@@ -1,0 +1,20 @@
+{
+  "name": "build-timestamp",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/build-timestamp-plugin",
+  "evidence": "https://plugins.jenkins.io/build-timestamp/",
+  "status": "officially-seeking-maintainer",
+  "installs": 13324,
+  "maintainers_listed": 3,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.272,
+    "estimate_mid": 0.369
+  },
+  "contributors_total": 18,
+  "contributors_12m": 4,
+  "age_years": 11.0,
+  "idle_months": 0.7,
+  "releases_12m": 1
+}

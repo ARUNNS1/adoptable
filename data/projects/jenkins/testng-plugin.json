@@ -1,0 +1,22 @@
+{
+  "name": "testng-plugin",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/testng-plugin-plugin",
+  "evidence": "https://plugins.jenkins.io/testng-plugin/",
+  "status": "officially-seeking-maintainer",
+  "installs": 6185,
+  "maintainers_listed": 3,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.296,
+    "estimate_mid": 0.393,
+    "published": 0.411,
+    "published_on": "2025-07-25"
+  },
+  "contributors_total": 39,
+  "contributors_12m": 3,
+  "age_years": 16.4,
+  "idle_months": 1.3,
+  "releases_12m": 3
+}

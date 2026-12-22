@@ -1,0 +1,20 @@
+{
+  "name": "versionnumber",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/versionnumber-plugin",
+  "evidence": "https://plugins.jenkins.io/versionnumber/",
+  "status": "officially-seeking-maintainer",
+  "installs": 4541,
+  "maintainers_listed": 4,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.265,
+    "estimate_mid": 0.362
+  },
+  "contributors_total": 25,
+  "contributors_12m": 1,
+  "age_years": 17.3,
+  "idle_months": 1.7,
+  "releases_12m": 0
+}

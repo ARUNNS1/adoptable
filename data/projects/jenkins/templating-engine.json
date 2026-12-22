@@ -1,0 +1,20 @@
+{
+  "name": "templating-engine",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/templating-engine-plugin",
+  "evidence": "https://plugins.jenkins.io/templating-engine/",
+  "status": "officially-seeking-maintainer",
+  "installs": 1494,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.257,
+    "estimate_mid": 0.354
+  },
+  "contributors_total": 27,
+  "contributors_12m": 0,
+  "age_years": 8.0,
+  "idle_months": 20.4,
+  "releases_12m": 0
+}

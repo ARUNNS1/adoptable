@@ -1,0 +1,20 @@
+{
+  "name": "m2release",
+  "ecosystem": "jenkins",
+  "repo": "https://github.com/jenkinsci/m2release-plugin",
+  "evidence": "https://plugins.jenkins.io/m2release/",
+  "status": "officially-seeking-maintainer",
+  "installs": 6772,
+  "maintainers_listed": 2,
+  "active_security_warnings": 0,
+  "checked_on": "2026-12-22",
+  "criticality": {
+    "estimate_low": 0.282,
+    "estimate_mid": 0.379
+  },
+  "contributors_total": 33,
+  "contributors_12m": 3,
+  "age_years": 17.8,
+  "idle_months": 3.9,
+  "releases_12m": 1
+}
