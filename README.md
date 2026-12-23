@@ -6,6 +6,17 @@ Hundreds of projects that companies run every day are asking for someone to look
 
 It starts with Jenkins, which had 346 plugins up for adoption on 22 December 2026. The list covers the ones whose code is publicly linked, and it refreshes every Monday. Other communities come next.
 
+## New here? Start with a small task
+
+You don't need to know Jenkins, and most first tasks need no code. Pick one, leave a comment so nobody doubles up, and open a pull request.
+
+- **Read and describe:** say what kind of help [five of these plugins](https://github.com/ARUNNS1/adoptable/issues/1) need.
+- **Write:** turn the adoption guide into a [one-page checklist](https://github.com/ARUNNS1/adoptable/issues/6), or translate [Before you adopt](#before-you-adopt-a-project) into your language. Hindi is done.
+- **Code a little:** [show each project's notes](https://github.com/ARUNNS1/adoptable/issues/15) in the table below.
+- **Code more:** connect [Debian](https://github.com/ARUNNS1/adoptable/issues/7), [Fedora](https://github.com/ARUNNS1/adoptable/issues/8), [WordPress](https://github.com/ARUNNS1/adoptable/issues/9) or [RubyGems](https://github.com/ARUNNS1/adoptable/issues/10).
+
+[All open tasks](https://github.com/ARUNNS1/adoptable/issues) · [How to contribute](CONTRIBUTING.md)
+
 ## Where help is needed most
 
 <!-- table:start -->
