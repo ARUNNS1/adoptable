@@ -116,6 +116,14 @@ So we compute the part git can show and add 0.097. That was the median gap betwe
 
 It needs Python 3.9 or newer and nothing else. Only `publish` also needs `psycopg` and a database.
 
+## Contributors
+
+Thank you to everyone who has helped:
+
+- [@pawanshrivas7](https://github.com/pawanshrivas7): Hindi translation of [Before you adopt](docs/before-you-adopt.hi.md)
+
+Your name goes here when your first pull request is merged.
+
 ## Licence
 
 [MIT](LICENSE), for the code and the data.
