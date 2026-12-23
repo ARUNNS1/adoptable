@@ -30,6 +30,17 @@ The file name must match `name` and the folder must match `ecosystem`. Leave the
 - **Adopt something and tell us.** Update its entry and add a note.
 - **Connect another community.** See [docs/first-issues.md](docs/first-issues.md).
 
+## Changing how data is published
+
+If your pull request touches `publish` or the database tables, test it on a copy of the data first:
+
+1. Load the list into your own database once (see [docs/self-host.md](docs/self-host.md)).
+2. On Neon, create a branch for your pull request (dashboard: **Branches**, then **New branch**). It's a full copy made in about a second.
+3. Point `DATABASE_URL` at the branch, run `python adoptable.py publish`, and check the tables.
+4. Delete the branch when the pull request is merged.
+
+Any other Postgres works too. Never paste a connection string into an issue or pull request.
+
 ## Using AI
 
 AI tools are fine. Two rules:

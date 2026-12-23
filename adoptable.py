@@ -294,6 +294,72 @@ def cmd_render(args) -> int:
     return 0
 
 
+COLUMNS = ("name", "ecosystem", "repo", "evidence", "status", "checked_on", "installs",
+           "maintainers_listed", "contributors_12m", "idle_months", "criticality")
+
+SCHEMA = """
+create table if not exists projects (
+  ecosystem text not null,
+  name text not null,
+  repo text, evidence text, status text, checked_on date,
+  installs integer, maintainers_listed integer, contributors_12m integer,
+  idle_months real, criticality real,
+  updated_at timestamptz not null default now(),
+  primary key (ecosystem, name)
+);
+create table if not exists snapshots (
+  taken_on date not null,
+  ecosystem text not null,
+  name text not null,
+  status text, installs integer, criticality real,
+  primary key (taken_on, ecosystem, name)
+);
+"""
+
+
+def criticality_value(entry: dict):
+    """The published OpenSSF score if there is one, else our mid estimate."""
+    c = entry.get("criticality")
+    if isinstance(c, dict):
+        return c["published"] if c.get("published") is not None else c.get("estimate_mid")
+    return c
+
+
+def rows(entries: list[dict]) -> list[tuple]:
+    """One tuple per entry, in COLUMNS order; missing values become None."""
+    return [tuple(criticality_value(e) if c == "criticality" else e.get(c) for c in COLUMNS) for e in entries]
+
+
+def cmd_publish(args) -> int:
+    """Copy index.json into Postgres (any provider; DATABASE_URL), keeping a dated snapshot."""
+    import os
+    url = args.database_url or os.environ.get("DATABASE_URL")
+    if not url:
+        print("Set DATABASE_URL (see docs/self-host.md)")
+        return 2
+    try:
+        import psycopg
+    except ImportError:
+        print('publish needs psycopg: pip install "psycopg[binary]"')
+        return 2
+    entries = json.loads((ROOT / "index.json").read_text("utf-8"))["projects"]
+    names = ", ".join(COLUMNS)
+    marks = ", ".join(["%s"] * len(COLUMNS))
+    updates = ", ".join(f"{c} = excluded.{c}" for c in COLUMNS[2:])
+    today = dt.date.today()
+    with psycopg.connect(url) as conn, conn.cursor() as cur:
+        cur.execute(SCHEMA)
+        cur.executemany(
+            f"insert into projects ({names}) values ({marks}) "
+            f"on conflict (ecosystem, name) do update set {updates}, updated_at = now()",
+            rows(entries))
+        cur.executemany(
+            "insert into snapshots values (%s, %s, %s, %s, %s, %s) on conflict do nothing",
+            [(today, e["ecosystem"], e["name"], e.get("status"), e.get("installs"), criticality_value(e)) for e in entries])
+    print(f"published {len(entries)} projects and a snapshot for {today}")
+    return 0
+
+
 def plugin_names(text: str) -> list[str]:
     """Plugin IDs from a Jenkins plugins.txt file ("git:5.7.0", "git", comments allowed)."""
     names = []
@@ -328,6 +394,7 @@ def main(argv: list[str] | None = None) -> int:
     p = commands.add_parser("measure"); p.add_argument("--min-installs", type=int, default=0); p.add_argument("--cache"); p.set_defaults(run=cmd_measure)
     p = commands.add_parser("validate"); p.set_defaults(run=cmd_validate)
     p = commands.add_parser("render"); p.add_argument("--limit", type=int, default=25); p.set_defaults(run=cmd_render)
+    p = commands.add_parser("publish"); p.add_argument("--database-url"); p.set_defaults(run=cmd_publish)
     p = commands.add_parser("check"); p.add_argument("file", nargs="?", default="plugins.txt"); p.add_argument("--strict", action="store_true"); p.add_argument("--github", action="store_true"); p.set_defaults(run=cmd_check)
     args = parser.parse_args(argv)
     return args.run(args)

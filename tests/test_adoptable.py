@@ -179,5 +179,30 @@ class RealData(unittest.TestCase):
         self.assertEqual(before, [(root / name).read_text("utf-8") for name in ("index.json", "README.md")])
 
 
+class PublishRows(unittest.TestCase):
+    def test_published_score_wins_over_estimate(self):
+        e = {"name": "x", "ecosystem": "jenkins", "criticality": {"published": 0.41, "estimate_mid": 0.3}}
+        self.assertEqual(adoptable.criticality_value(e), 0.41)
+
+    def test_estimate_used_when_unpublished(self):
+        e = {"name": "x", "ecosystem": "jenkins", "criticality": {"published": None, "estimate_mid": 0.37}}
+        self.assertEqual(adoptable.criticality_value(e), 0.37)
+
+    def test_rows_follow_columns_and_fill_gaps(self):
+        row = adoptable.rows([{"name": "x", "ecosystem": "jenkins"}])[0]
+        self.assertEqual(len(row), len(adoptable.COLUMNS))
+        self.assertEqual(row[:2], ("x", "jenkins"))
+        self.assertIsNone(row[-1])
+
+    def test_publish_without_url_explains(self):
+        import os
+        saved = os.environ.pop("DATABASE_URL", None)
+        try:
+            self.assertEqual(adoptable.main(["publish"]), 2)
+        finally:
+            if saved is not None:
+                os.environ["DATABASE_URL"] = saved
+
+
 if __name__ == "__main__":
     unittest.main()

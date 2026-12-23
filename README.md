@@ -78,6 +78,10 @@ Or run it yourself:
 python adoptable.py check plugins.txt
 ```
 
+## Run your own index
+
+Want to query the list, join it with your own systems or track changes week by week? `python adoptable.py publish` loads it into any Postgres database. We recommend [Neon](https://neon.com)'s free plan, and the [setup guide](docs/self-host.md) takes about five minutes.
+
 ## Before you adopt a project
 [हिंदी में पढ़ें](docs/before-you-adopt.hi.md)
 
@@ -108,8 +112,9 @@ So we compute the part git can show and add 0.097. That was the median gap betwe
 | `python adoptable.py validate` | Check every data file |
 | `python adoptable.py render` | Rebuild `index.json` and the table above |
 | `python adoptable.py check plugins.txt` | Find your own plugins on the list |
+| `python adoptable.py publish` | Load the list into Postgres ([setup](docs/self-host.md)) |
 
-It needs Python 3.9 or newer and nothing else.
+It needs Python 3.9 or newer and nothing else. Only `publish` also needs `psycopg` and a database.
 
 ## Licence
 
