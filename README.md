@@ -78,6 +78,10 @@ Or run it yourself:
 python adoptable.py check plugins.txt
 ```
 
+## Planning to apply to Google Summer of Code?
+
+Read this first. GSoC 2027 is only open to students and open source beginners, and its FAQ says regular contributors to an open source project are not beginners ([GSoC FAQ](https://developers.google.com/open-source/gsoc/faq)). Becoming a plugin's maintainer can make you ineligible. If you plan to apply, check with the GSoC organisation before you adopt. Thanks to Kris Stern of the Jenkins project for flagging this.
+
 ## Run your own index
 
 Want to query the list, join it with your own systems or track changes week by week? `python adoptable.py publish` loads it into any Postgres database. We recommend [Neon](https://neon.com)'s free plan, and the [setup guide](docs/self-host.md) takes about five minutes.
