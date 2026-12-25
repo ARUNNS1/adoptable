@@ -11,7 +11,7 @@ It starts with Jenkins, which had 346 plugins up for adoption on 22 December 202
 You don't need to know Jenkins, and most first tasks need no code. Pick one, leave a comment so nobody doubles up, and open a pull request.
 
 - **Read and describe:** say what kind of help [five of these plugins](https://github.com/ARUNNS1/adoptable/issues/1) need.
-- **Write:** turn the adoption guide into a [one-page checklist](https://github.com/ARUNNS1/adoptable/issues/6), or translate [Before you adopt](#before-you-adopt-a-project) into your language. Hindi is done.
+- **Write:** turn the adoption guide into a [one-page checklist](https://github.com/ARUNNS1/adoptable/issues/6), or translate [Before you adopt](#before-you-adopt-a-project) into your language ([pick a language](https://github.com/ARUNNS1/adoptable/issues?q=is%3Aopen+label%3A%22good+first+issue%22+Translate)). Hindi is done.
 - **Code a little:** [show each project's notes](https://github.com/ARUNNS1/adoptable/issues/15) in the table below.
 - **Code more:** connect [Debian](https://github.com/ARUNNS1/adoptable/issues/7), [Fedora](https://github.com/ARUNNS1/adoptable/issues/8), [WordPress](https://github.com/ARUNNS1/adoptable/issues/9) or [RubyGems](https://github.com/ARUNNS1/adoptable/issues/10).
 
@@ -87,7 +87,7 @@ Read this first. GSoC 2027 is only open to students and open source beginners, a
 Want to query the list, join it with your own systems or track changes week by week? `python adoptable.py publish` loads it into any Postgres database. We recommend [Neon](https://neon.com)'s free plan, and the [setup guide](docs/self-host.md) takes about five minutes.
 
 ## Before you adopt a project
-[हिंदी में पढ़ें](docs/before-you-adopt.hi.md)
+Read it in: [हिंदी](docs/before-you-adopt.hi.md)
 
 Adoption is a promise to the people who run that software.
 
