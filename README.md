@@ -87,7 +87,7 @@ Read this first. GSoC 2027 is only open to students and open source beginners, a
 Want to query the list, join it with your own systems or track changes week by week? `python adoptable.py publish` loads it into any Postgres database. We recommend [Neon](https://neon.com)'s free plan, and the [setup guide](docs/self-host.md) takes about five minutes.
 
 ## Before you adopt a project
-Read it in: [हिंदी](docs/before-you-adopt.hi.md) · [Português (Brasil)](docs/before-you-adopt.pt-BR.md) · [Español](docs/before-you-adopt.es.md)
+Read it in: [हिंदी](docs/before-you-adopt.hi.md) · [Português (Brasil)](docs/before-you-adopt.pt-BR.md) · [Español](docs/before-you-adopt.es.md) · [Nederlands](docs/before-you-adopt.nl.md)
 
 Adoption is a promise to the people who run that software.
 
