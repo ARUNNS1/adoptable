@@ -1,11 +1,11 @@
 # Bago mo ampunin ang isang proyekto
 
-Maaaring mapuno ang buhay ng isang maintainer ng mga isyu, release, at mga inaasahan ng ibang tao. Bago mo tanggapin ang responsibilidad para sa isang proyekto, isaalang-alang ang mga sumusunod na punto.
+Basahin ito sa: [English](../README.md#before-you-adopt-a-project)
 
-1. **Tingnan ang lisensya at ang pagmamay-ari.** Sino ang may hawak ng copyright, at ang lisensya ba ay nagpapahintulot sa pagbabago ng maintainer? Kailangan mo bang humingi ng pahintulot mula sa kasalukuyang maintainer, o maaari kang mag-fork?
-2. **Tantiyahin ang dami ng trabaho.** Gaano karaming bukas na isyu at pull request ang mayroon, gaano kadalas kailangang maglabas ng bagong bersyon, at may mga responsibilidad ba sa seguridad o suporta na kasama?
-3. **Kausapin ang komunidad.** Ipakilala ang iyong sarili sa mga kasalukuyang contributor at user, ipaliwanag ang iyong mga plano, at alamin kung may iba pang interesado na tumulong o makibahagi sa responsibilidad.
-4. **Maghanda para sa paglipat.** Sino ang may access sa repository, sa package registry, sa domain, at sa mga release key? Magplano ng unti-unting paglipat, at isulat ang lahat ng access na kakailanganin mo.
-5. **Magtakda ng hangganan at magpahinga.** Magpasya kung gaano karaming oras ang kaya mong ibigay, makipag-usap nang malinaw tungkol sa oras ng pagtugon, at tandaan na ayos lang na humingi ng tulong o tumanggi.
+Ang pag-adopt ay isang pangako sa mga taong umaasa na sa proyekto. May ilang bagay na dapat munang gawin nang tama:
 
-Ang pag-adopt ng proyekto ay isang pangako sa mga taong umaasa rito. Tanggapin lamang ito kung kaya mong panindigan ang pangakong iyon sa paraang napapanatili para sa iyo.
+- **Magsimula sa isang pull request, hindi sa paghingi ng access.** Ayusin ang build, i-triage ang mga isyu, at maglabas ng maliit na release. Mas malamang na ibigay ng isang pagod na maintainer ang proyekto sa taong gumagawa na ng trabaho.
+- **Gamitin ang tunay mong pagkakakilanlan.** Sa xz backdoor noong 2024, isang boluntaryo ang gumugol ng halos dalawang taon sa pagkuha ng tiwala bago maglagay ng malisyosong code. May mabuting dahilan ang mga maintainer na mag-ingat sa mga bagong tao, at makatutulong ang pagiging bukas tungkol sa kung sino ka.
+- **Panatilihin ang mga taong naroon na.** Humingi na makasama sila sa halip na palitan sila. Ang mga kasalukuyang contributor ang nakakaalam kung bakit ganoon ang code, at mahalaga ang tuloy-tuloy na kaalaman para sa mga user.
+- **Maging maaabot para sa mga ulat tungkol sa seguridad.** Kung hindi mo kayang tumugon sa mga ulat tungkol sa seguridad, huwag mong tanggapin ang proyekto.
+- **Umalis nang hayagan kapag wala ka nang oras.** Sabihin ito sa publiko, para mahanap ng susunod na tao ang proyekto sa listahang ito sa halip na manghula kung may nag-aalaga pa ba rito.
