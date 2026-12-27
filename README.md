@@ -131,3 +131,6 @@ Your name goes here when your first pull request is merged.
 ## Licence
 
 [MIT](LICENSE), for the code and the data.
+
+Before offering to adopt a listed project, check the project's own repository for recent maintainer activity and confirm that it is still looking for help. Listings can change between refreshes, so this avoids duplicate offers.
+
