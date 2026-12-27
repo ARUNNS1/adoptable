@@ -2,6 +2,8 @@
 
 Every kind of help counts. Adding one project takes about five minutes.
 
+All contributions are volunteer and unpaid. Please don't ask for payment in claims or pull requests; we can't accept work offered on paid terms.
+
 ## Add a project
 
 1. Find a project whose community **officially** says it needs a maintainer. A quiet repository is not enough. You need a public page, label or notice.
