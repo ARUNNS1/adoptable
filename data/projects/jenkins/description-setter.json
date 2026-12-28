@@ -3,11 +3,11 @@
   "ecosystem": "jenkins",
   "repo": "https://github.com/jenkinsci/description-setter-plugin",
   "evidence": "https://plugins.jenkins.io/description-setter/",
-  "status": "officially-seeking-maintainer",
+  "status": "no-longer-listed",
   "installs": 8303,
   "maintainers_listed": 2,
   "active_security_warnings": 0,
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-28",
   "criticality": {
     "estimate_low": 0.267,
     "estimate_mid": 0.364

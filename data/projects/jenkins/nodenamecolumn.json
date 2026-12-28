@@ -7,14 +7,14 @@
   "installs": 781,
   "maintainers_listed": 0,
   "active_security_warnings": 0,
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-28",
   "criticality": {
-    "estimate_low": 0.191,
-    "estimate_mid": 0.288
+    "estimate_low": 0.19,
+    "estimate_mid": 0.287
   },
   "contributors_total": 4,
   "contributors_12m": 0,
   "age_years": 16.9,
-  "idle_months": 101.1,
+  "idle_months": 101.3,
   "releases_12m": 0
 }

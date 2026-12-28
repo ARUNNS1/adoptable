@@ -1,26 +1,6 @@
 {
- "count": 332,
+ "count": 328,
  "projects": [
-  {
-   "name": "run-condition",
-   "ecosystem": "jenkins",
-   "repo": "https://github.com/jenkinsci/run-condition-plugin",
-   "evidence": "https://plugins.jenkins.io/run-condition/",
-   "status": "officially-seeking-maintainer",
-   "installs": 51431,
-   "maintainers_listed": 5,
-   "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
-   "criticality": {
-    "estimate_low": 0.268,
-    "estimate_mid": 0.365
-   },
-   "contributors_total": 24,
-   "contributors_12m": 4,
-   "age_years": 15.1,
-   "idle_months": 0.7,
-   "releases_12m": 0
-  },
   {
    "name": "conditional-buildstep",
    "ecosystem": "jenkins",
@@ -30,7 +10,7 @@
    "installs": 46908,
    "maintainers_listed": 7,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.272,
     "estimate_mid": 0.369
@@ -38,30 +18,8 @@
    "contributors_total": 31,
    "contributors_12m": 2,
    "age_years": 15.2,
-   "idle_months": 0.7,
+   "idle_months": 0.9,
    "releases_12m": 0
-  },
-  {
-   "name": "copyartifact",
-   "ecosystem": "jenkins",
-   "repo": "https://github.com/jenkinsci/copyartifact-plugin",
-   "evidence": "https://plugins.jenkins.io/copyartifact/",
-   "status": "officially-seeking-maintainer",
-   "installs": 39784,
-   "maintainers_listed": 4,
-   "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
-   "criticality": {
-    "estimate_low": 0.302,
-    "estimate_mid": 0.399,
-    "published": 0.348,
-    "published_on": "2025-07-25"
-   },
-   "contributors_total": 61,
-   "contributors_12m": 2,
-   "age_years": 16.8,
-   "idle_months": 0.3,
-   "releases_12m": 2
   },
   {
    "name": "mercurial",
@@ -72,15 +30,15 @@
    "installs": 36329,
    "maintainers_listed": 7,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.3,
     "estimate_mid": 0.397
    },
    "contributors_total": 76,
-   "contributors_12m": 1,
+   "contributors_12m": 0,
    "age_years": 19.7,
-   "idle_months": 1.6,
+   "idle_months": 1.8,
    "releases_12m": 1
   },
   {
@@ -90,20 +48,20 @@
    "evidence": "https://plugins.jenkins.io/job-dsl/",
    "status": "officially-seeking-maintainer",
    "installs": 35822,
-   "maintainers_listed": 2,
+   "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.358,
-    "estimate_mid": 0.455,
+    "estimate_low": 0.375,
+    "estimate_mid": 0.472,
     "published": 0.412,
     "published_on": "2025-07-25"
    },
-   "contributors_total": 256,
-   "contributors_12m": 5,
-   "age_years": 15.0,
-   "idle_months": 0.6,
-   "releases_12m": 5
+   "contributors_total": 259,
+   "contributors_12m": 8,
+   "age_years": 15.1,
+   "idle_months": 0.0,
+   "releases_12m": 16
   },
   {
    "name": "nodelabelparameter",
@@ -114,7 +72,7 @@
    "installs": 15966,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.289,
     "estimate_mid": 0.386
@@ -122,7 +80,7 @@
    "contributors_total": 38,
    "contributors_12m": 2,
    "age_years": 15.6,
-   "idle_months": 0.3,
+   "idle_months": 0.0,
    "releases_12m": 1
   },
   {
@@ -134,7 +92,7 @@
    "installs": 15842,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.208,
     "estimate_mid": 0.305
@@ -142,7 +100,7 @@
    "contributors_total": 3,
    "contributors_12m": 1,
    "age_years": 4.2,
-   "idle_months": 0.7,
+   "idle_months": 0.9,
    "releases_12m": 0
   },
   {
@@ -154,15 +112,15 @@
    "installs": 14572,
    "maintainers_listed": 5,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.316,
     "estimate_mid": 0.413
    },
    "contributors_total": 83,
    "contributors_12m": 4,
-   "age_years": 15.8,
-   "idle_months": 0.0,
+   "age_years": 15.9,
+   "idle_months": 0.2,
    "releases_12m": 2
   },
   {
@@ -174,36 +132,16 @@
    "installs": 13324,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.272,
-    "estimate_mid": 0.369
+    "estimate_low": 0.274,
+    "estimate_mid": 0.371
    },
-   "contributors_total": 18,
-   "contributors_12m": 4,
+   "contributors_total": 19,
+   "contributors_12m": 5,
    "age_years": 11.0,
-   "idle_months": 0.7,
+   "idle_months": 0.0,
    "releases_12m": 1
-  },
-  {
-   "name": "ivy",
-   "ecosystem": "jenkins",
-   "repo": "https://github.com/jenkinsci/ivy-plugin",
-   "evidence": "https://plugins.jenkins.io/ivy/",
-   "status": "officially-seeking-maintainer",
-   "installs": 12484,
-   "maintainers_listed": 1,
-   "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
-   "criticality": {
-    "estimate_low": 0.292,
-    "estimate_mid": 0.389
-   },
-   "contributors_total": 41,
-   "contributors_12m": 2,
-   "age_years": 19.1,
-   "idle_months": 1.3,
-   "releases_12m": 2
   },
   {
    "name": "icon-shim",
@@ -214,7 +152,7 @@
    "installs": 12067,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.227,
     "estimate_mid": 0.324
@@ -222,7 +160,7 @@
    "contributors_total": 10,
    "contributors_12m": 0,
    "age_years": 12.4,
-   "idle_months": 70.7,
+   "idle_months": 70.9,
    "releases_12m": 0
   },
   {
@@ -234,7 +172,7 @@
    "installs": 12044,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.291,
     "estimate_mid": 0.388
@@ -242,28 +180,8 @@
    "contributors_total": 52,
    "contributors_12m": 3,
    "age_years": 17.3,
-   "idle_months": 2.7,
+   "idle_months": 2.9,
    "releases_12m": 1
-  },
-  {
-   "name": "description-setter",
-   "ecosystem": "jenkins",
-   "repo": "https://github.com/jenkinsci/description-setter-plugin",
-   "evidence": "https://plugins.jenkins.io/description-setter/",
-   "status": "officially-seeking-maintainer",
-   "installs": 8303,
-   "maintainers_listed": 2,
-   "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
-   "criticality": {
-    "estimate_low": 0.267,
-    "estimate_mid": 0.364
-   },
-   "contributors_total": 27,
-   "contributors_12m": 0,
-   "age_years": 18.9,
-   "idle_months": 1.3,
-   "releases_12m": 0
   },
   {
    "name": "promoted-builds",
@@ -274,7 +192,7 @@
    "installs": 7950,
    "maintainers_listed": 9,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.307,
     "estimate_mid": 0.404,
@@ -284,7 +202,7 @@
    "contributors_total": 103,
    "contributors_12m": 4,
    "age_years": 20.1,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 1
   },
   {
@@ -296,7 +214,7 @@
    "installs": 6779,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.218,
     "estimate_mid": 0.315
@@ -304,7 +222,7 @@
    "contributors_total": 7,
    "contributors_12m": 0,
    "age_years": 16.1,
-   "idle_months": 74.9,
+   "idle_months": 75.1,
    "releases_12m": 0
   },
   {
@@ -316,7 +234,7 @@
    "installs": 6772,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.282,
     "estimate_mid": 0.379
@@ -324,7 +242,7 @@
    "contributors_total": 33,
    "contributors_12m": 3,
    "age_years": 17.8,
-   "idle_months": 3.9,
+   "idle_months": 4.1,
    "releases_12m": 1
   },
   {
@@ -336,15 +254,15 @@
    "installs": 6547,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.268,
-    "estimate_mid": 0.365
+    "estimate_low": 0.267,
+    "estimate_mid": 0.364
    },
    "contributors_total": 14,
    "contributors_12m": 1,
    "age_years": 10.8,
-   "idle_months": 0.5,
+   "idle_months": 0.7,
    "releases_12m": 1
   },
   {
@@ -356,18 +274,18 @@
    "installs": 6185,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.296,
-    "estimate_mid": 0.393,
+    "estimate_low": 0.303,
+    "estimate_mid": 0.4,
     "published": 0.411,
     "published_on": "2025-07-25"
    },
-   "contributors_total": 39,
-   "contributors_12m": 3,
+   "contributors_total": 41,
+   "contributors_12m": 5,
    "age_years": 16.4,
-   "idle_months": 1.3,
-   "releases_12m": 3
+   "idle_months": 0.0,
+   "releases_12m": 5
   },
   {
    "name": "permissive-script-security",
@@ -378,7 +296,7 @@
    "installs": 6157,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.217,
     "estimate_mid": 0.314
@@ -386,7 +304,7 @@
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 10.6,
-   "idle_months": 44.1,
+   "idle_months": 44.3,
    "releases_12m": 0
   },
   {
@@ -398,7 +316,7 @@
    "installs": 5687,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.26,
     "estimate_mid": 0.357
@@ -406,7 +324,7 @@
    "contributors_total": 18,
    "contributors_12m": 1,
    "age_years": 13.9,
-   "idle_months": 0.7,
+   "idle_months": 0.9,
    "releases_12m": 0
   },
   {
@@ -418,15 +336,15 @@
    "installs": 5148,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.256,
-    "estimate_mid": 0.353
+    "estimate_low": 0.254,
+    "estimate_mid": 0.351
    },
    "contributors_total": 10,
    "contributors_12m": 2,
    "age_years": 15.1,
-   "idle_months": 4.4,
+   "idle_months": 4.6,
    "releases_12m": 1
   },
   {
@@ -438,7 +356,7 @@
    "installs": 4607,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.295,
     "estimate_mid": 0.392
@@ -446,7 +364,7 @@
    "contributors_total": 56,
    "contributors_12m": 2,
    "age_years": 19.6,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 1
   },
   {
@@ -458,7 +376,7 @@
    "installs": 4564,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.232,
     "estimate_mid": 0.329
@@ -466,7 +384,7 @@
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 15.4,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 0
   },
   {
@@ -478,7 +396,7 @@
    "installs": 4541,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.265,
     "estimate_mid": 0.362
@@ -486,7 +404,7 @@
    "contributors_total": 25,
    "contributors_12m": 1,
    "age_years": 17.3,
-   "idle_months": 1.7,
+   "idle_months": 1.8,
    "releases_12m": 0
   },
   {
@@ -498,7 +416,7 @@
    "installs": 4463,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.229,
     "estimate_mid": 0.326
@@ -506,7 +424,7 @@
    "contributors_total": 6,
    "contributors_12m": 0,
    "age_years": 11.6,
-   "idle_months": 28.5,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -518,7 +436,7 @@
    "installs": 4234,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.255,
     "estimate_mid": 0.352
@@ -526,7 +444,7 @@
    "contributors_total": 9,
    "contributors_12m": 2,
    "age_years": 13.5,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 1
   },
   {
@@ -538,7 +456,7 @@
    "installs": 3694,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.243,
     "estimate_mid": 0.34
@@ -546,7 +464,7 @@
    "contributors_total": 10,
    "contributors_12m": 1,
    "age_years": 18.0,
-   "idle_months": 8.8,
+   "idle_months": 9.0,
    "releases_12m": 0
   },
   {
@@ -558,15 +476,15 @@
    "installs": 3659,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.266,
     "estimate_mid": 0.363
    },
    "contributors_total": 14,
    "contributors_12m": 1,
-   "age_years": 10.2,
-   "idle_months": 11.7,
+   "age_years": 10.3,
+   "idle_months": 11.9,
    "releases_12m": 2
   },
   {
@@ -578,7 +496,7 @@
    "installs": 3444,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.246,
     "estimate_mid": 0.343
@@ -586,7 +504,7 @@
    "contributors_total": 16,
    "contributors_12m": 0,
    "age_years": 15.0,
-   "idle_months": 40.9,
+   "idle_months": 41.1,
    "releases_12m": 0
   },
   {
@@ -598,7 +516,7 @@
    "installs": 2868,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.233,
     "estimate_mid": 0.33
@@ -606,7 +524,7 @@
    "contributors_total": 10,
    "contributors_12m": 0,
    "age_years": 17.8,
-   "idle_months": 53.3,
+   "idle_months": 53.5,
    "releases_12m": 0
   },
   {
@@ -618,7 +536,7 @@
    "installs": 2555,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.239,
     "estimate_mid": 0.336
@@ -626,7 +544,7 @@
    "contributors_total": 7,
    "contributors_12m": 0,
    "age_years": 13.7,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 0
   },
   {
@@ -638,15 +556,15 @@
    "installs": 2537,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.282,
     "estimate_mid": 0.379
    },
    "contributors_total": 37,
    "contributors_12m": 3,
-   "age_years": 15.7,
-   "idle_months": 4.3,
+   "age_years": 15.8,
+   "idle_months": 4.5,
    "releases_12m": 1
   },
   {
@@ -658,7 +576,7 @@
    "installs": 2433,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.256,
     "estimate_mid": 0.353
@@ -666,7 +584,7 @@
    "contributors_total": 21,
    "contributors_12m": 0,
    "age_years": 14.3,
-   "idle_months": 18.2,
+   "idle_months": 18.4,
    "releases_12m": 0
   },
   {
@@ -678,7 +596,7 @@
    "installs": 2332,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.251,
     "estimate_mid": 0.348
@@ -686,7 +604,7 @@
    "contributors_total": 20,
    "contributors_12m": 0,
    "age_years": 19.4,
-   "idle_months": 36.6,
+   "idle_months": 36.8,
    "releases_12m": 0
   },
   {
@@ -698,15 +616,15 @@
    "installs": 2320,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.27,
     "estimate_mid": 0.367
    },
    "contributors_total": 19,
    "contributors_12m": 1,
-   "age_years": 10.5,
-   "idle_months": 1.3,
+   "age_years": 10.6,
+   "idle_months": 1.5,
    "releases_12m": 1
   },
   {
@@ -718,7 +636,7 @@
    "installs": 1998,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.242,
     "estimate_mid": 0.339
@@ -726,7 +644,7 @@
    "contributors_total": 11,
    "contributors_12m": 0,
    "age_years": 13.4,
-   "idle_months": 21.8,
+   "idle_months": 22.0,
    "releases_12m": 0
   },
   {
@@ -738,7 +656,7 @@
    "installs": 1973,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.266,
     "estimate_mid": 0.363
@@ -746,7 +664,7 @@
    "contributors_total": 33,
    "contributors_12m": 0,
    "age_years": 17.9,
-   "idle_months": 17.9,
+   "idle_months": 18.1,
    "releases_12m": 0
   },
   {
@@ -758,7 +676,7 @@
    "installs": 1954,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.205,
     "estimate_mid": 0.302
@@ -766,7 +684,7 @@
    "contributors_total": 2,
    "contributors_12m": 0,
    "age_years": 12.8,
-   "idle_months": 47.6,
+   "idle_months": 47.8,
    "releases_12m": 0
   },
   {
@@ -778,7 +696,7 @@
    "installs": 1947,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.261,
     "estimate_mid": 0.358
@@ -786,7 +704,7 @@
    "contributors_total": 13,
    "contributors_12m": 1,
    "age_years": 15.3,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 1
   },
   {
@@ -798,7 +716,7 @@
    "installs": 1914,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.215,
     "estimate_mid": 0.312
@@ -806,7 +724,7 @@
    "contributors_total": 8,
    "contributors_12m": 0,
    "age_years": 13.3,
-   "idle_months": 86.5,
+   "idle_months": 86.7,
    "releases_12m": 0
   },
   {
@@ -818,7 +736,7 @@
    "installs": 1904,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.144,
     "estimate_mid": 0.241
@@ -826,7 +744,7 @@
    "contributors_total": 8,
    "contributors_12m": 0,
    "age_years": 18.4,
-   "idle_months": 136.9,
+   "idle_months": 137.1,
    "releases_12m": 0
   },
   {
@@ -838,7 +756,7 @@
    "installs": 1863,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.238,
     "estimate_mid": 0.335
@@ -846,7 +764,7 @@
    "contributors_total": 12,
    "contributors_12m": 0,
    "age_years": 17.0,
-   "idle_months": 48.0,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -858,7 +776,7 @@
    "installs": 1849,
    "maintainers_listed": 2,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.257,
     "estimate_mid": 0.354
@@ -866,7 +784,7 @@
    "contributors_total": 17,
    "contributors_12m": 1,
    "age_years": 19.2,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 0
   },
   {
@@ -878,7 +796,7 @@
    "installs": 1847,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.238,
     "estimate_mid": 0.335
@@ -886,7 +804,7 @@
    "contributors_total": 10,
    "contributors_12m": 0,
    "age_years": 11.3,
-   "idle_months": 32.4,
+   "idle_months": 32.6,
    "releases_12m": 0
   },
   {
@@ -898,7 +816,7 @@
    "installs": 1733,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.142,
     "estimate_mid": 0.239
@@ -906,7 +824,7 @@
    "contributors_total": 7,
    "contributors_12m": 0,
    "age_years": 18.7,
-   "idle_months": 149.5,
+   "idle_months": 149.6,
    "releases_12m": 0
   },
   {
@@ -918,7 +836,7 @@
    "installs": 1709,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.111,
     "estimate_mid": 0.208
@@ -926,7 +844,7 @@
    "contributors_total": 1,
    "contributors_12m": 0,
    "age_years": 14.3,
-   "idle_months": 159.1,
+   "idle_months": 159.3,
    "releases_12m": 0
   },
   {
@@ -938,7 +856,7 @@
    "installs": 1675,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.126,
     "estimate_mid": 0.223
@@ -946,7 +864,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 15.0,
-   "idle_months": 136.2,
+   "idle_months": 136.4,
    "releases_12m": 0
   },
   {
@@ -958,7 +876,7 @@
    "installs": 1644,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.224,
     "estimate_mid": 0.321
@@ -966,7 +884,7 @@
    "contributors_total": 6,
    "contributors_12m": 0,
    "age_years": 17.7,
-   "idle_months": 48.0,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -978,15 +896,15 @@
    "installs": 1643,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.227,
     "estimate_mid": 0.324
    },
    "contributors_total": 7,
    "contributors_12m": 0,
-   "age_years": 13.5,
-   "idle_months": 48.0,
+   "age_years": 13.6,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -998,7 +916,7 @@
    "installs": 1618,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.291,
     "estimate_mid": 0.388
@@ -1006,7 +924,7 @@
    "contributors_total": 30,
    "contributors_12m": 4,
    "age_years": 9.7,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 3
   },
   {
@@ -1018,15 +936,15 @@
    "installs": 1596,
    "maintainers_listed": 2,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.249,
-    "estimate_mid": 0.346
+    "estimate_low": 0.248,
+    "estimate_mid": 0.345
    },
    "contributors_total": 16,
    "contributors_12m": 0,
    "age_years": 14.7,
-   "idle_months": 28.5,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -1038,7 +956,7 @@
    "installs": 1583,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.18,
     "estimate_mid": 0.277
@@ -1046,7 +964,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 13.1,
-   "idle_months": 105.8,
+   "idle_months": 106.0,
    "releases_12m": 0
   },
   {
@@ -1058,15 +976,15 @@
    "installs": 1571,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.209,
     "estimate_mid": 0.306
    },
    "contributors_total": 6,
    "contributors_12m": 0,
-   "age_years": 16.2,
-   "idle_months": 86.5,
+   "age_years": 16.3,
+   "idle_months": 86.7,
    "releases_12m": 0
   },
   {
@@ -1078,7 +996,7 @@
    "installs": 1523,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.25,
     "estimate_mid": 0.347
@@ -1086,7 +1004,7 @@
    "contributors_total": 12,
    "contributors_12m": 0,
    "age_years": 16.8,
-   "idle_months": 1.3,
+   "idle_months": 1.5,
    "releases_12m": 0
   },
   {
@@ -1098,7 +1016,7 @@
    "installs": 1494,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.257,
     "estimate_mid": 0.354
@@ -1106,7 +1024,7 @@
    "contributors_total": 27,
    "contributors_12m": 0,
    "age_years": 8.0,
-   "idle_months": 20.4,
+   "idle_months": 20.6,
    "releases_12m": 0
   },
   {
@@ -1118,7 +1036,7 @@
    "installs": 1487,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.23,
     "estimate_mid": 0.327
@@ -1126,7 +1044,7 @@
    "contributors_total": 8,
    "contributors_12m": 0,
    "age_years": 16.9,
-   "idle_months": 48.0,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -1138,7 +1056,7 @@
    "installs": 1422,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.246,
     "estimate_mid": 0.343
@@ -1146,7 +1064,7 @@
    "contributors_total": 9,
    "contributors_12m": 1,
    "age_years": 15.0,
-   "idle_months": 0.7,
+   "idle_months": 0.9,
    "releases_12m": 0
   },
   {
@@ -1158,7 +1076,7 @@
    "installs": 1413,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.286,
     "estimate_mid": 0.383,
@@ -1168,7 +1086,7 @@
    "contributors_total": 39,
    "contributors_12m": 2,
    "age_years": 16.7,
-   "idle_months": 1.6,
+   "idle_months": 1.8,
    "releases_12m": 1
   },
   {
@@ -1180,7 +1098,7 @@
    "installs": 1388,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.221,
     "estimate_mid": 0.318
@@ -1188,7 +1106,7 @@
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 15.1,
-   "idle_months": 47.8,
+   "idle_months": 48.0,
    "releases_12m": 0
   },
   {
@@ -1200,7 +1118,7 @@
    "installs": 1371,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.135,
     "estimate_mid": 0.232
@@ -1208,7 +1126,7 @@
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 18.4,
-   "idle_months": 176.5,
+   "idle_months": 176.7,
    "releases_12m": 0
   },
   {
@@ -1220,15 +1138,15 @@
    "installs": 1369,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.205,
     "estimate_mid": 0.302
    },
    "contributors_total": 2,
    "contributors_12m": 0,
-   "age_years": 14.4,
-   "idle_months": 48.0,
+   "age_years": 14.5,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -1240,7 +1158,7 @@
    "installs": 1368,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.257,
     "estimate_mid": 0.354
@@ -1248,7 +1166,7 @@
    "contributors_total": 40,
    "contributors_12m": 0,
    "age_years": 19.3,
-   "idle_months": 67.6,
+   "idle_months": 67.8,
    "releases_12m": 0
   },
   {
@@ -1260,15 +1178,15 @@
    "installs": 1319,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.26,
     "estimate_mid": 0.357
    },
    "contributors_total": 28,
    "contributors_12m": 0,
-   "age_years": 17.8,
-   "idle_months": 28.5,
+   "age_years": 17.9,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -1280,15 +1198,15 @@
    "installs": 1314,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.234,
     "estimate_mid": 0.331
    },
    "contributors_total": 7,
    "contributors_12m": 0,
-   "age_years": 15.7,
-   "idle_months": 15.8,
+   "age_years": 15.8,
+   "idle_months": 16.0,
    "releases_12m": 0
   },
   {
@@ -1300,7 +1218,7 @@
    "installs": 1270,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.221,
     "estimate_mid": 0.318
@@ -1308,7 +1226,7 @@
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 15.4,
-   "idle_months": 47.7,
+   "idle_months": 47.9,
    "releases_12m": 0
   },
   {
@@ -1320,7 +1238,7 @@
    "installs": 1263,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.232,
     "estimate_mid": 0.329
@@ -1328,7 +1246,7 @@
    "contributors_total": 9,
    "contributors_12m": 0,
    "age_years": 17.2,
-   "idle_months": 48.0,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -1340,7 +1258,7 @@
    "installs": 1263,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.249,
     "estimate_mid": 0.346
@@ -1348,7 +1266,7 @@
    "contributors_total": 16,
    "contributors_12m": 0,
    "age_years": 19.3,
-   "idle_months": 24.1,
+   "idle_months": 24.3,
    "releases_12m": 0
   },
   {
@@ -1360,7 +1278,7 @@
    "installs": 1205,
    "maintainers_listed": 2,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.255,
     "estimate_mid": 0.352
@@ -1368,7 +1286,7 @@
    "contributors_total": 22,
    "contributors_12m": 0,
    "age_years": 10.7,
-   "idle_months": 28.5,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -1380,15 +1298,15 @@
    "installs": 1155,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.212,
-    "estimate_mid": 0.309
+    "estimate_low": 0.211,
+    "estimate_mid": 0.308
    },
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 15.4,
-   "idle_months": 47.8,
+   "idle_months": 48.0,
    "releases_12m": 0
   },
   {
@@ -1400,7 +1318,7 @@
    "installs": 1150,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.247,
     "estimate_mid": 0.344
@@ -1408,7 +1326,7 @@
    "contributors_total": 19,
    "contributors_12m": 0,
    "age_years": 18.1,
-   "idle_months": 48.0,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -1420,7 +1338,7 @@
    "installs": 1049,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.247,
     "estimate_mid": 0.344
@@ -1428,7 +1346,7 @@
    "contributors_total": 15,
    "contributors_12m": 0,
    "age_years": 11.2,
-   "idle_months": 28.5,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -1440,7 +1358,7 @@
    "installs": 1033,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.238,
     "estimate_mid": 0.335
@@ -1448,7 +1366,7 @@
    "contributors_total": 15,
    "contributors_12m": 0,
    "age_years": 20.1,
-   "idle_months": 62.3,
+   "idle_months": 62.5,
    "releases_12m": 0
   },
   {
@@ -1460,15 +1378,15 @@
    "installs": 1002,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.238,
     "estimate_mid": 0.335
    },
    "contributors_total": 9,
    "contributors_12m": 0,
-   "age_years": 13.3,
-   "idle_months": 21.7,
+   "age_years": 13.4,
+   "idle_months": 21.9,
    "releases_12m": 0
   },
   {
@@ -1480,7 +1398,7 @@
    "installs": 951,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.254,
     "estimate_mid": 0.351
@@ -1488,7 +1406,7 @@
    "contributors_total": 10,
    "contributors_12m": 1,
    "age_years": 12.7,
-   "idle_months": 3.7,
+   "idle_months": 3.9,
    "releases_12m": 1
   },
   {
@@ -1500,7 +1418,7 @@
    "installs": 925,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.307,
     "estimate_mid": 0.404
@@ -1508,7 +1426,7 @@
    "contributors_total": 32,
    "contributors_12m": 2,
    "age_years": 16.4,
-   "idle_months": 0.0,
+   "idle_months": 0.2,
    "releases_12m": 7
   },
   {
@@ -1520,7 +1438,7 @@
    "installs": 915,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.212,
     "estimate_mid": 0.309
@@ -1528,7 +1446,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 14.4,
-   "idle_months": 47.6,
+   "idle_months": 47.8,
    "releases_12m": 0
   },
   {
@@ -1540,15 +1458,15 @@
    "installs": 915,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.225,
-    "estimate_mid": 0.322
+    "estimate_low": 0.224,
+    "estimate_mid": 0.321
    },
    "contributors_total": 6,
    "contributors_12m": 0,
    "age_years": 14.0,
-   "idle_months": 45.9,
+   "idle_months": 46.1,
    "releases_12m": 0
   },
   {
@@ -1560,7 +1478,7 @@
    "installs": 895,
    "maintainers_listed": 2,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.25,
     "estimate_mid": 0.347
@@ -1568,7 +1486,7 @@
    "contributors_total": 33,
    "contributors_12m": 0,
    "age_years": 18.4,
-   "idle_months": 74.9,
+   "idle_months": 75.1,
    "releases_12m": 0
   },
   {
@@ -1580,7 +1498,7 @@
    "installs": 894,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.221,
     "estimate_mid": 0.318
@@ -1588,7 +1506,7 @@
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 13.8,
-   "idle_months": 47.7,
+   "idle_months": 47.9,
    "releases_12m": 0
   },
   {
@@ -1600,7 +1518,7 @@
    "installs": 891,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.142,
     "estimate_mid": 0.239
@@ -1608,7 +1526,7 @@
    "contributors_total": 7,
    "contributors_12m": 0,
    "age_years": 18.4,
-   "idle_months": 176.5,
+   "idle_months": 176.7,
    "releases_12m": 0
   },
   {
@@ -1620,15 +1538,15 @@
    "installs": 875,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.266,
     "estimate_mid": 0.363
    },
    "contributors_total": 17,
    "contributors_12m": 2,
-   "age_years": 12.5,
-   "idle_months": 4.5,
+   "age_years": 12.6,
+   "idle_months": 4.7,
    "releases_12m": 1
   },
   {
@@ -1640,15 +1558,15 @@
    "installs": 814,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.202,
-    "estimate_mid": 0.299
+    "estimate_low": 0.201,
+    "estimate_mid": 0.298
    },
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 12.4,
-   "idle_months": 86.5,
+   "idle_months": 86.7,
    "releases_12m": 0
   },
   {
@@ -1660,15 +1578,15 @@
    "installs": 803,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.144,
-    "estimate_mid": 0.241
+    "estimate_low": 0.143,
+    "estimate_mid": 0.24
    },
    "contributors_total": 1,
    "contributors_12m": 0,
    "age_years": 9.7,
-   "idle_months": 115.5,
+   "idle_months": 115.7,
    "releases_12m": 0
   },
   {
@@ -1680,15 +1598,15 @@
    "installs": 794,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.126,
     "estimate_mid": 0.223
    },
    "contributors_total": 3,
    "contributors_12m": 0,
-   "age_years": 15.2,
-   "idle_months": 149.7,
+   "age_years": 15.3,
+   "idle_months": 149.9,
    "releases_12m": 0
   },
   {
@@ -1700,15 +1618,15 @@
    "installs": 781,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.191,
-    "estimate_mid": 0.288
+    "estimate_low": 0.19,
+    "estimate_mid": 0.287
    },
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 16.9,
-   "idle_months": 101.1,
+   "idle_months": 101.3,
    "releases_12m": 0
   },
   {
@@ -1720,7 +1638,7 @@
    "installs": 755,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.199,
     "estimate_mid": 0.296
@@ -1728,7 +1646,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 13.7,
-   "idle_months": 82.3,
+   "idle_months": 82.5,
    "releases_12m": 0
   },
   {
@@ -1740,7 +1658,7 @@
    "installs": 724,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.126,
     "estimate_mid": 0.223
@@ -1748,7 +1666,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 16.3,
-   "idle_months": 158.2,
+   "idle_months": 158.4,
    "releases_12m": 0
   },
   {
@@ -1760,7 +1678,7 @@
    "installs": 667,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.253,
     "estimate_mid": 0.35
@@ -1768,7 +1686,7 @@
    "contributors_total": 12,
    "contributors_12m": 0,
    "age_years": 13.7,
-   "idle_months": 0.7,
+   "idle_months": 0.9,
    "releases_12m": 0
   },
   {
@@ -1780,7 +1698,7 @@
    "installs": 663,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.126,
     "estimate_mid": 0.223
@@ -1788,7 +1706,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 17.1,
-   "idle_months": 176.5,
+   "idle_months": 176.7,
    "releases_12m": 0
   },
   {
@@ -1800,7 +1718,7 @@
    "installs": 656,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.239,
     "estimate_mid": 0.336
@@ -1808,7 +1726,7 @@
    "contributors_total": 15,
    "contributors_12m": 0,
    "age_years": 7.9,
-   "idle_months": 41.8,
+   "idle_months": 42.0,
    "releases_12m": 0
   },
   {
@@ -1820,15 +1738,15 @@
    "installs": 652,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.241,
     "estimate_mid": 0.338
    },
    "contributors_total": 11,
    "contributors_12m": 0,
-   "age_years": 16.1,
-   "idle_months": 25.8,
+   "age_years": 16.2,
+   "idle_months": 26.0,
    "releases_12m": 0
   },
   {
@@ -1840,7 +1758,7 @@
    "installs": 650,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.22,
     "estimate_mid": 0.317
@@ -1848,7 +1766,7 @@
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 15.4,
-   "idle_months": 32.6,
+   "idle_months": 32.8,
    "releases_12m": 0
   },
   {
@@ -1860,7 +1778,7 @@
    "installs": 646,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.131,
     "estimate_mid": 0.228
@@ -1868,7 +1786,7 @@
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 17.5,
-   "idle_months": 176.5,
+   "idle_months": 176.7,
    "releases_12m": 0
   },
   {
@@ -1880,7 +1798,7 @@
    "installs": 646,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.189,
     "estimate_mid": 0.286
@@ -1888,7 +1806,7 @@
    "contributors_total": 2,
    "contributors_12m": 0,
    "age_years": 14.6,
-   "idle_months": 88.3,
+   "idle_months": 88.5,
    "releases_12m": 0
   },
   {
@@ -1900,15 +1818,15 @@
    "installs": 645,
    "maintainers_listed": 1,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.237,
     "estimate_mid": 0.334
    },
    "contributors_total": 9,
    "contributors_12m": 0,
-   "age_years": 17.4,
-   "idle_months": 28.5,
+   "age_years": 17.5,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -1920,15 +1838,15 @@
    "installs": 636,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.195,
-    "estimate_mid": 0.292
+    "estimate_low": 0.194,
+    "estimate_mid": 0.291
    },
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 13.7,
-   "idle_months": 101.1,
+   "idle_months": 101.3,
    "releases_12m": 0
   },
   {
@@ -1940,7 +1858,7 @@
    "installs": 622,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.233,
     "estimate_mid": 0.33
@@ -1948,7 +1866,7 @@
    "contributors_total": 9,
    "contributors_12m": 0,
    "age_years": 11.6,
-   "idle_months": 44.3,
+   "idle_months": 44.5,
    "releases_12m": 0
   },
   {
@@ -1960,15 +1878,15 @@
    "installs": 618,
    "maintainers_listed": 2,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
-    "estimate_low": 0.171,
-    "estimate_mid": 0.268
+    "estimate_low": 0.169,
+    "estimate_mid": 0.266
    },
    "contributors_total": 16,
    "contributors_12m": 0,
    "age_years": 17.7,
-   "idle_months": 119.1,
+   "idle_months": 119.3,
    "releases_12m": 0
   },
   {
@@ -1980,7 +1898,7 @@
    "installs": 617,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.126,
     "estimate_mid": 0.223
@@ -1988,7 +1906,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 14.9,
-   "idle_months": 164.3,
+   "idle_months": 164.5,
    "releases_12m": 0
   },
   {
@@ -2000,7 +1918,7 @@
    "installs": 612,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.251,
     "estimate_mid": 0.348
@@ -2008,7 +1926,7 @@
    "contributors_total": 18,
    "contributors_12m": 0,
    "age_years": 15.6,
-   "idle_months": 28.5,
+   "idle_months": 28.6,
    "releases_12m": 0
   },
   {
@@ -2020,7 +1938,7 @@
    "installs": 602,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.237,
     "estimate_mid": 0.334
@@ -2028,7 +1946,7 @@
    "contributors_total": 7,
    "contributors_12m": 2,
    "age_years": 14.9,
-   "idle_months": 4.4,
+   "idle_months": 4.6,
    "releases_12m": 0
   },
   {
@@ -2040,7 +1958,7 @@
    "installs": 582,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.111,
     "estimate_mid": 0.208
@@ -2048,7 +1966,7 @@
    "contributors_total": 1,
    "contributors_12m": 0,
    "age_years": 14.4,
-   "idle_months": 171.3,
+   "idle_months": 171.5,
    "releases_12m": 0
   },
   {
@@ -2060,7 +1978,7 @@
    "installs": 582,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.111,
     "estimate_mid": 0.208
@@ -2068,7 +1986,7 @@
    "contributors_total": 1,
    "contributors_12m": 0,
    "age_years": 12.8,
-   "idle_months": 153.1,
+   "idle_months": 153.3,
    "releases_12m": 0
   },
   {
@@ -2080,7 +1998,7 @@
    "installs": 565,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.221,
     "estimate_mid": 0.318
@@ -2088,7 +2006,7 @@
    "contributors_total": 5,
    "contributors_12m": 0,
    "age_years": 11.1,
-   "idle_months": 45.8,
+   "idle_months": 46.0,
    "releases_12m": 0
   },
   {
@@ -2100,7 +2018,7 @@
    "installs": 553,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.216,
     "estimate_mid": 0.313
@@ -2108,7 +2026,7 @@
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 15.1,
-   "idle_months": 48.0,
+   "idle_months": 48.2,
    "releases_12m": 0
   },
   {
@@ -2120,7 +2038,7 @@
    "installs": 547,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.111,
     "estimate_mid": 0.208
@@ -2128,7 +2046,7 @@
    "contributors_total": 1,
    "contributors_12m": 0,
    "age_years": 14.4,
-   "idle_months": 172.3,
+   "idle_months": 172.5,
    "releases_12m": 0
   },
   {
@@ -2140,7 +2058,7 @@
    "installs": 508,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.126,
     "estimate_mid": 0.223
@@ -2148,7 +2066,7 @@
    "contributors_total": 3,
    "contributors_12m": 0,
    "age_years": 15.3,
-   "idle_months": 160.6,
+   "idle_months": 160.8,
    "releases_12m": 0
   },
   {
@@ -2160,15 +2078,15 @@
    "installs": 506,
    "maintainers_listed": 2,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.25,
     "estimate_mid": 0.347
    },
    "contributors_total": 20,
    "contributors_12m": 0,
-   "age_years": 12.1,
-   "idle_months": 41.8,
+   "age_years": 12.2,
+   "idle_months": 42.0,
    "releases_12m": 0
   },
   {
@@ -2180,7 +2098,7 @@
    "installs": 506,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-28",
    "criticality": {
     "estimate_low": 0.202,
     "estimate_mid": 0.299
@@ -2188,7 +2106,7 @@
    "contributors_total": 4,
    "contributors_12m": 0,
    "age_years": 14.0,
-   "idle_months": 86.1,
+   "idle_months": 86.3,
    "releases_12m": 0
   },
   {
@@ -2200,7 +2118,7 @@
    "installs": 481,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "AnchorChain",
@@ -2211,7 +2129,7 @@
    "installs": 478,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "job-poll-action-plugin",
@@ -2222,7 +2140,7 @@
    "installs": 441,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "cygpath",
@@ -2233,7 +2151,7 @@
    "installs": 417,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "description-column-plugin",
@@ -2244,7 +2162,7 @@
    "installs": 405,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "pwauth",
@@ -2255,7 +2173,7 @@
    "installs": 400,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "maven-release-cascade",
@@ -2266,7 +2184,7 @@
    "installs": 385,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "call-remote-job-plugin",
@@ -2277,7 +2195,7 @@
    "installs": 384,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "bitbucket-kubernetes-credentials",
@@ -2288,7 +2206,7 @@
    "installs": 380,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "console-tail",
@@ -2299,7 +2217,7 @@
    "installs": 359,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "testlink",
@@ -2310,7 +2228,7 @@
    "installs": 355,
    "maintainers_listed": 2,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "URLSCM",
@@ -2321,7 +2239,7 @@
    "installs": 354,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "tracking-svn",
@@ -2332,7 +2250,7 @@
    "installs": 349,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "deployed-on-column",
@@ -2343,7 +2261,7 @@
    "installs": 347,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "tmpcleaner",
@@ -2354,7 +2272,7 @@
    "installs": 335,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "backup-interrupt-plugin",
@@ -2365,7 +2283,7 @@
    "installs": 334,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jobtype-column",
@@ -2376,7 +2294,7 @@
    "installs": 327,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "queue-cleanup",
@@ -2387,7 +2305,7 @@
    "installs": 318,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "job-node-stalker",
@@ -2398,7 +2316,7 @@
    "installs": 315,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "template-workflows",
@@ -2409,7 +2327,7 @@
    "installs": 313,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "terminal",
@@ -2420,7 +2338,7 @@
    "installs": 311,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "started-by-envvar",
@@ -2431,7 +2349,7 @@
    "installs": 299,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "dry-run",
@@ -2442,7 +2360,7 @@
    "installs": 298,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "archived-artifact-url-viewer",
@@ -2453,7 +2371,7 @@
    "installs": 293,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "aws-beanstalk-publisher-plugin",
@@ -2464,7 +2382,7 @@
    "installs": 290,
    "maintainers_listed": 1,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jobrevision",
@@ -2475,7 +2393,7 @@
    "installs": 289,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "fxcop-runner",
@@ -2486,7 +2404,7 @@
    "installs": 288,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "websocket",
@@ -2497,7 +2415,7 @@
    "installs": 285,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "lighthouse-report",
@@ -2508,7 +2426,7 @@
    "installs": 281,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "hsts-filter-plugin",
@@ -2519,7 +2437,7 @@
    "installs": 278,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "covcomplplot",
@@ -2530,7 +2448,7 @@
    "installs": 272,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "job-log-logger-plugin",
@@ -2541,7 +2459,7 @@
    "installs": 271,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "cppncss",
@@ -2552,7 +2470,7 @@
    "installs": 270,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "post-completed-build-result",
@@ -2563,7 +2481,7 @@
    "installs": 265,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "lastsuccessversioncolumn",
@@ -2574,7 +2492,7 @@
    "installs": 259,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "matrixtieparent",
@@ -2585,7 +2503,7 @@
    "installs": 253,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "deployment-notification",
@@ -2596,7 +2514,7 @@
    "installs": 251,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "accelerated-build-now-plugin",
@@ -2607,7 +2525,7 @@
    "installs": 249,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "svncompat13",
@@ -2618,7 +2536,7 @@
    "installs": 242,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "seleniumrc-plugin",
@@ -2629,7 +2547,7 @@
    "installs": 237,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "javancss",
@@ -2640,7 +2558,7 @@
    "installs": 228,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "short-workspace-path",
@@ -2651,7 +2569,7 @@
    "installs": 228,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jslint",
@@ -2662,7 +2580,7 @@
    "installs": 225,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "thucydides",
@@ -2673,7 +2591,7 @@
    "installs": 218,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "lastfailureversioncolumn",
@@ -2684,7 +2602,7 @@
    "installs": 216,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "metadata",
@@ -2695,7 +2613,7 @@
    "installs": 215,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "build-alias-setter",
@@ -2706,7 +2624,7 @@
    "installs": 211,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "network-monitor",
@@ -2717,7 +2635,7 @@
    "installs": 207,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "artifact-diff-plugin",
@@ -2728,7 +2646,7 @@
    "installs": 204,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jython",
@@ -2739,7 +2657,7 @@
    "installs": 199,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "metrics-graphite",
@@ -2750,7 +2668,7 @@
    "installs": 199,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "audit2db",
@@ -2761,7 +2679,7 @@
    "installs": 197,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "BlameSubversion",
@@ -2772,7 +2690,7 @@
    "installs": 193,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "dos-trigger",
@@ -2783,7 +2701,7 @@
    "installs": 192,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "mailcommander",
@@ -2794,7 +2712,7 @@
    "installs": 183,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jboss",
@@ -2805,7 +2723,7 @@
    "installs": 182,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "upstream-downstream-view",
@@ -2816,7 +2734,7 @@
    "installs": 177,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "was-builder",
@@ -2827,7 +2745,7 @@
    "installs": 177,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "slave-prerequisites",
@@ -2838,7 +2756,7 @@
    "installs": 176,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "selenium-aes",
@@ -2849,7 +2767,7 @@
    "installs": 168,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "gitblit",
@@ -2860,7 +2778,7 @@
    "installs": 166,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "script-realm",
@@ -2871,7 +2789,7 @@
    "installs": 164,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "delete-log-plugin",
@@ -2882,7 +2800,7 @@
    "installs": 159,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "cccc",
@@ -2893,7 +2811,7 @@
    "installs": 157,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "virtualbox",
@@ -2904,7 +2822,7 @@
    "installs": 157,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "slave-proxy",
@@ -2915,7 +2833,7 @@
    "installs": 155,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jobtemplates",
@@ -2926,7 +2844,7 @@
    "installs": 146,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "database-sqlite",
@@ -2937,7 +2855,7 @@
    "installs": 138,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "zoom",
@@ -2946,9 +2864,9 @@
    "evidence": "https://plugins.jenkins.io/zoom/",
    "status": "officially-seeking-maintainer",
    "installs": 137,
-   "maintainers_listed": 2,
+   "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "wix",
@@ -2959,7 +2877,7 @@
    "installs": 133,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "dependency-queue-plugin",
@@ -2970,7 +2888,7 @@
    "installs": 132,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "mongodb",
@@ -2981,7 +2899,7 @@
    "installs": 127,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "dumpling",
@@ -2992,7 +2910,7 @@
    "installs": 125,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "buildcontext-capture",
@@ -3003,7 +2921,7 @@
    "installs": 123,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "codecover",
@@ -3014,7 +2932,7 @@
    "installs": 122,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "pending-changes",
@@ -3025,7 +2943,7 @@
    "installs": 119,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "list-command",
@@ -3036,7 +2954,7 @@
    "installs": 113,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "scons",
@@ -3047,7 +2965,7 @@
    "installs": 113,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "sicci_for_xcode",
@@ -3058,7 +2976,7 @@
    "installs": 111,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "accurev",
@@ -3069,7 +2987,7 @@
    "installs": 110,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "ivy-report",
@@ -3080,7 +2998,7 @@
    "installs": 110,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "polarion",
@@ -3091,7 +3009,7 @@
    "installs": 108,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "proc-cleaner-plugin",
@@ -3102,7 +3020,7 @@
    "installs": 108,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "selection-tasks-plugin",
@@ -3113,7 +3031,7 @@
    "installs": 108,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "trac",
@@ -3124,7 +3042,7 @@
    "installs": 107,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "compound-slaves",
@@ -3135,7 +3053,7 @@
    "installs": 102,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "mttr",
@@ -3146,7 +3064,7 @@
    "installs": 101,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "sms",
@@ -3157,7 +3075,7 @@
    "installs": 101,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "html-audio-notifier",
@@ -3168,7 +3086,7 @@
    "installs": 100,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "benchmark",
@@ -3179,7 +3097,7 @@
    "installs": 99,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "livescreenshot",
@@ -3190,7 +3108,7 @@
    "installs": 97,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jswidgets",
@@ -3201,7 +3119,7 @@
    "installs": 96,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "ezwall",
@@ -3212,7 +3130,7 @@
    "installs": 95,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "CustomHistory",
@@ -3223,7 +3141,7 @@
    "installs": 94,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "skype-notifier",
@@ -3234,7 +3152,7 @@
    "installs": 93,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "mailmap-resolver",
@@ -3245,7 +3163,7 @@
    "installs": 92,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "search-all-results-plugin",
@@ -3256,7 +3174,7 @@
    "installs": 92,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "figlet-buildstep",
@@ -3267,7 +3185,7 @@
    "installs": 90,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jna-posix-api",
@@ -3278,7 +3196,7 @@
    "installs": 90,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "s3-jobcacher-storage",
@@ -3289,7 +3207,7 @@
    "installs": 88,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "clearcase-ucm-plugin",
@@ -3300,7 +3218,7 @@
    "installs": 86,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "qc",
@@ -3311,7 +3229,7 @@
    "installs": 86,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "gcal",
@@ -3322,7 +3240,7 @@
    "installs": 84,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "node-sharing-executor",
@@ -3333,7 +3251,7 @@
    "installs": 84,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "slave-squatter",
@@ -3344,7 +3262,7 @@
    "installs": 84,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "gnat",
@@ -3355,7 +3273,7 @@
    "installs": 83,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "chosen",
@@ -3366,7 +3284,7 @@
    "installs": 81,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "ec2-cloud-axis",
@@ -3377,7 +3295,7 @@
    "installs": 81,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "scripted-cloud-plugin",
@@ -3388,7 +3306,7 @@
    "installs": 80,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jcaptcha-plugin",
@@ -3399,7 +3317,7 @@
    "installs": 79,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "clearcase-ucm-api",
@@ -3410,7 +3328,7 @@
    "installs": 77,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "scala-junit-name-decoder",
@@ -3421,7 +3339,7 @@
    "installs": 77,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "escaped-markup-plugin",
@@ -3432,7 +3350,7 @@
    "installs": 76,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "cygwin-process-killer",
@@ -3443,7 +3361,7 @@
    "installs": 73,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "simpleclearcase",
@@ -3454,7 +3372,7 @@
    "installs": 73,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "crowd",
@@ -3465,7 +3383,7 @@
    "installs": 72,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "violation-columns",
@@ -3476,7 +3394,7 @@
    "installs": 72,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "dumpinfo-buildwrapper-plugin",
@@ -3487,7 +3405,7 @@
    "installs": 67,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "mongodb-document-upload",
@@ -3498,7 +3416,7 @@
    "installs": 67,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "sourcemonitor",
@@ -3509,7 +3427,7 @@
    "installs": 66,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "nsiqcollector",
@@ -3520,7 +3438,7 @@
    "installs": 63,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "oki-docki",
@@ -3531,7 +3449,7 @@
    "installs": 63,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "bugzilla",
@@ -3542,7 +3460,7 @@
    "installs": 62,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "pom2config",
@@ -3553,7 +3471,7 @@
    "installs": 60,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "SSSCM",
@@ -3564,7 +3482,7 @@
    "installs": 58,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "googleanalytics",
@@ -3575,7 +3493,7 @@
    "installs": 58,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "build-line",
@@ -3586,7 +3504,7 @@
    "installs": 55,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "monitor-remote-job",
@@ -3597,7 +3515,7 @@
    "installs": 54,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "logaction-plugin",
@@ -3608,7 +3526,7 @@
    "installs": 50,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "TwilioNotifier",
@@ -3619,7 +3537,7 @@
    "installs": 48,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "leiningen-plugin",
@@ -3630,7 +3548,7 @@
    "installs": 47,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "emmacoveragecolumn",
@@ -3641,7 +3559,7 @@
    "installs": 45,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "one-shot-executor",
@@ -3652,7 +3570,7 @@
    "installs": 45,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "persistent-build-queue-plugin",
@@ -3663,7 +3581,7 @@
    "installs": 44,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "dbCharts",
@@ -3674,7 +3592,7 @@
    "installs": 43,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "ios-device-connector",
@@ -3685,7 +3603,7 @@
    "installs": 43,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "async-job",
@@ -3696,7 +3614,7 @@
    "installs": 41,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "clearcase-ucm-baseline",
@@ -3707,7 +3625,7 @@
    "installs": 41,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "associated-files",
@@ -3718,7 +3636,7 @@
    "installs": 40,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "bazaar",
@@ -3729,7 +3647,7 @@
    "installs": 40,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "buckminster",
@@ -3740,7 +3658,7 @@
    "installs": 40,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "synergy",
@@ -3751,7 +3669,7 @@
    "installs": 38,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "gem-publisher",
@@ -3762,7 +3680,7 @@
    "installs": 37,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "deploygate-plugin",
@@ -3773,7 +3691,7 @@
    "installs": 36,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "keep-slave-disconnected",
@@ -3784,7 +3702,7 @@
    "installs": 36,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "growl",
@@ -3795,7 +3713,7 @@
    "installs": 33,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "distTest",
@@ -3806,7 +3724,7 @@
    "installs": 32,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "concordionpresenter",
@@ -3817,7 +3735,7 @@
    "installs": 30,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jbpm-workflow-plugin",
@@ -3828,7 +3746,7 @@
    "installs": 29,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "locked-files-report",
@@ -3839,7 +3757,7 @@
    "installs": 29,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "concurrent-login-plugin",
@@ -3850,7 +3768,7 @@
    "installs": 28,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "crittercism-dsym",
@@ -3861,7 +3779,7 @@
    "installs": 28,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "rad-builder",
@@ -3872,7 +3790,7 @@
    "installs": 28,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "trac-publisher-plugin",
@@ -3883,7 +3801,7 @@
    "installs": 28,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "unicorn",
@@ -3894,7 +3812,7 @@
    "installs": 27,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "clearcase-release",
@@ -3905,7 +3823,7 @@
    "installs": 26,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "xpath-config-viewer",
@@ -3916,7 +3834,7 @@
    "installs": 26,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "labmanager",
@@ -3927,7 +3845,7 @@
    "installs": 24,
    "maintainers_listed": 0,
    "active_security_warnings": 3,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "testabilityexplorer",
@@ -3938,7 +3856,7 @@
    "installs": 24,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "vault-scm-plugin",
@@ -3949,7 +3867,7 @@
    "installs": 23,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "thread-dump-action-plugin",
@@ -3960,7 +3878,7 @@
    "installs": 22,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "browser-axis-plugin",
@@ -3971,7 +3889,7 @@
    "installs": 21,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "ipmessenger-plugin",
@@ -3982,7 +3900,7 @@
    "installs": 21,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "people-redirector",
@@ -3993,7 +3911,7 @@
    "installs": 21,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "rrod",
@@ -4004,7 +3922,7 @@
    "installs": 21,
    "maintainers_listed": 0,
    "active_security_warnings": 2,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "unreliable-slave-plugin",
@@ -4015,7 +3933,7 @@
    "installs": 21,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "assembla",
@@ -4026,7 +3944,7 @@
    "installs": 20,
    "maintainers_listed": 0,
    "active_security_warnings": 3,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "eclipse-update-site",
@@ -4037,7 +3955,7 @@
    "installs": 19,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "gating-core",
@@ -4048,7 +3966,7 @@
    "installs": 19,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jenkins-tag-cloud-plugin",
@@ -4059,7 +3977,7 @@
    "installs": 19,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "twitter",
@@ -4070,7 +3988,7 @@
    "installs": 19,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "flashlog-plugin",
@@ -4081,7 +3999,7 @@
    "installs": 18,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "tibco-builder",
@@ -4092,7 +4010,7 @@
    "installs": 18,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "job-strongauth-simple",
@@ -4103,7 +4021,7 @@
    "installs": 17,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "pvcs_scm",
@@ -4114,7 +4032,7 @@
    "installs": 17,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "tag-profiler",
@@ -4125,7 +4043,7 @@
    "installs": 17,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jenkins-testswarm-plugin",
@@ -4136,7 +4054,7 @@
    "installs": 16,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "sametime",
@@ -4147,7 +4065,7 @@
    "installs": 16,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "vboxwrapper",
@@ -4158,7 +4076,7 @@
    "installs": 16,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "random-job-builder",
@@ -4169,7 +4087,7 @@
    "installs": 15,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "harvest",
@@ -4180,7 +4098,7 @@
    "installs": 14,
    "maintainers_listed": 1,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "tattletale-plugin",
@@ -4191,7 +4109,7 @@
    "installs": 13,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "transifex",
@@ -4202,7 +4120,7 @@
    "installs": 13,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "japex",
@@ -4213,7 +4131,7 @@
    "installs": 12,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "logentries",
@@ -4224,7 +4142,7 @@
    "installs": 12,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "metrics-ganglia",
@@ -4235,7 +4153,7 @@
    "installs": 12,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "testopia",
@@ -4246,7 +4164,7 @@
    "installs": 12,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "argus-notifier",
@@ -4257,7 +4175,7 @@
    "installs": 11,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "blink1",
@@ -4268,7 +4186,7 @@
    "installs": 11,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "cmvc",
@@ -4279,7 +4197,7 @@
    "installs": 10,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "collabnet-automic-deploy",
@@ -4290,7 +4208,7 @@
    "installs": 10,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "node-sharing-orchestrator",
@@ -4301,7 +4219,7 @@
    "installs": 8,
    "maintainers_listed": 2,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "hadoop",
@@ -4312,7 +4230,7 @@
    "installs": 7,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jprt",
@@ -4323,7 +4241,7 @@
    "installs": 7,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "nis-notification-lamp",
@@ -4334,7 +4252,7 @@
    "installs": 7,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "simpleupdatesite",
@@ -4345,7 +4263,7 @@
    "installs": 7,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "tuxdroid",
@@ -4356,7 +4274,7 @@
    "installs": 7,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "collabnet-uc4-deploy",
@@ -4367,7 +4285,7 @@
    "installs": 6,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "graphql-server",
@@ -4378,7 +4296,7 @@
    "installs": 6,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "suite-test-groups-publisher",
@@ -4389,7 +4307,7 @@
    "installs": 6,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "darcs",
@@ -4400,7 +4318,7 @@
    "installs": 5,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "jbpm-embedded-plugin",
@@ -4411,7 +4329,7 @@
    "installs": 5,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "nerrvana-plugin",
@@ -4422,7 +4340,7 @@
    "installs": 5,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "oslc-cm",
@@ -4433,7 +4351,7 @@
    "installs": 5,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "stackhammer",
@@ -4444,7 +4362,7 @@
    "installs": 5,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "beaker-builder",
@@ -4455,7 +4373,7 @@
    "installs": 4,
    "maintainers_listed": 1,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "cachet-gating",
@@ -4466,7 +4384,7 @@
    "installs": 4,
    "maintainers_listed": 3,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "rusalad-plugin",
@@ -4477,7 +4395,7 @@
    "installs": 4,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "writable-filesystem-monitor",
@@ -4488,7 +4406,7 @@
    "installs": 4,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "caliper-ci",
@@ -4499,7 +4417,7 @@
    "installs": 3,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "elOyente",
@@ -4510,7 +4428,7 @@
    "installs": 3,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "smart-jenkins",
@@ -4521,7 +4439,7 @@
    "installs": 3,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "asakusa-satellite-plugin",
@@ -4532,7 +4450,7 @@
    "installs": 2,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "campfire",
@@ -4543,7 +4461,7 @@
    "installs": 2,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "refit",
@@ -4554,7 +4472,7 @@
    "installs": 2,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "application-director-plugin",
@@ -4565,7 +4483,7 @@
    "installs": 1,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "configurationslicing",
@@ -4576,7 +4494,7 @@
    "installs": 1,
    "maintainers_listed": 4,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "hckrnews",
@@ -4587,7 +4505,7 @@
    "installs": 1,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "ironmq-notifier",
@@ -4598,7 +4516,7 @@
    "installs": 1,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "lingr-plugin",
@@ -4609,7 +4527,7 @@
    "installs": 1,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "statuspage-gating",
@@ -4620,7 +4538,7 @@
    "installs": 1,
    "maintainers_listed": 1,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "vertx",
@@ -4631,7 +4549,7 @@
    "installs": 1,
    "maintainers_listed": 0,
    "active_security_warnings": 0,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   },
   {
    "name": "xpdev",
@@ -4642,7 +4560,7 @@
    "installs": 1,
    "maintainers_listed": 0,
    "active_security_warnings": 1,
-   "checked_on": "2026-12-22"
+   "checked_on": "2026-12-28"
   }
  ]
 }

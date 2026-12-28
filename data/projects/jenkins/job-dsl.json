@@ -5,18 +5,18 @@
   "evidence": "https://plugins.jenkins.io/job-dsl/",
   "status": "officially-seeking-maintainer",
   "installs": 35822,
-  "maintainers_listed": 2,
+  "maintainers_listed": 3,
   "active_security_warnings": 0,
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-28",
   "criticality": {
-    "estimate_low": 0.358,
-    "estimate_mid": 0.455,
+    "estimate_low": 0.375,
+    "estimate_mid": 0.472,
     "published": 0.412,
     "published_on": "2025-07-25"
   },
-  "contributors_total": 256,
-  "contributors_12m": 5,
-  "age_years": 15.0,
-  "idle_months": 0.6,
-  "releases_12m": 5
+  "contributors_total": 259,
+  "contributors_12m": 8,
+  "age_years": 15.1,
+  "idle_months": 0.0,
+  "releases_12m": 16
 }
